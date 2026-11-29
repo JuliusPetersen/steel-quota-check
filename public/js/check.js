@@ -182,7 +182,10 @@ export function meltAndPour(origin, melt) {
     "Without a mill certificate, invoices, delivery notes or long-term supplier declarations count only if they show both items, and only until 30 Sep 2027.",
   ];
   if (!m) notes.push("Melt-and-pour country unknown. Ask the supplier before shipping, not at the border.");
-  else if (m !== origin) notes.push(`Melted in ${m}, origin ${origin}. The quota follows non-preferential origin, so check that rolling in ${origin} really confers origin. If the steel was melted in the EU and processed in ${origin} without a change of origin, Art. 4(2) of Implementing Regulation (EU) 2026/1457 still treats it like goods from ${origin}.`);
+  else if (m !== origin) {
+    notes.push(`Melted in ${m}, origin ${origin}. The quota follows non-preferential origin, so check that the work done in ${origin} really confers origin.`);
+    if (EU.includes(m)) notes.push(`The steel was melted in the EU. If the processing in ${origin} did not change its origin, Art. 4(2) of Implementing Regulation (EU) 2026/1457 still treats it like goods from ${origin}.`);
+  }
   return notes;
 }
 
