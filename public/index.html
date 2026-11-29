@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Steel quota check</title>
+<meta name="description" content="Paste steel order lines and see which EU tariff quota each one draws on, how fast it ran out in Q3 and Q4 2026, who pays the 50 % duty and what it costs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Independent tool on public EU data. TARIC status of 27 Nov 2026.</p>
+    <h1>Will this steel order pay 50&nbsp;% duty?</h1>
+    <p class="lede">Since 1 July 2026 every tonne of steel above the EU tariff quota pays a 50&nbsp;% duty (Regulation (EU) 2026/1384). Quotas reset each quarter and many are gone on the opening day. Paste the steel lines of a quote or your open orders and see, line by line, which quota applies, how it behaved in the last two quarters, who pays and how much.</p>
+  </div>
+</header>
+
+<main>
+  <section class="wrap clock" aria-labelledby="clock-h">
+    <h2 id="clock-h">When each quota ran out</h2>
+    <p class="note">Each dot is one of the 276 quotas open to imports from outside the EEA, placed on the day it was used up. Quotas that lasted the quarter are counted on the right. Q4 2026 runs until 31 December; data stops on 27 November.</p>
+    <div id="clock" class="clock-chart" role="img" aria-label="Timeline of quota exhaustion in Q3 and Q4 2026"></div>
+    <p id="clock-summary" class="clock-summary"></p>
+  </section>
+
+  <section class="wrap checker" aria-labelledby="check-h">
+    <h2 id="check-h">Check your lines</h2>
+    <p class="note">One line per order position. Copy columns straight from Excel or your ERP export, with or without a header row. Order: description, CN code, origin, melt-and-pour country, tonnes, customs value per tonne in €, Incoterm, expected clearance date. A CN code gives an exact answer; a description alone is a guess.</p>
+    <label for="lines" class="field-label">Order lines</label>
+    <textarea id="lines" rows="7" spellcheck="false" placeholder="Rundstahl 42CrMo4 Ø60 blank gezogen;;Türkei;Türkei;40;980;FCA;12.01.2027"></textarea>
+    <div class="actions">
+      <button id="run" type="button" class="primary">Check lines</button>
+      <button id="example" type="button">Load example lines</button>
+      <label class="toggle"><input type="checkbox" id="use-ai" checked> Read descriptions with AI when no CN code is given</label>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <div id="results"></div>
+  </section>
+
+  <section class="wrap ledger" aria-labelledby="ledger-h">
+    <h2 id="ledger-h">All quotas by category</h2>
+    <p class="note">Country quota first, then the shared pools. Days are counted from the first day of the quarter; "lasted" means volume was left at the end, which carries over to the next quarter until June 2027.</p>
+    <label for="cat" class="field-label">Category</label>
+    <select id="cat"></select>
+    <div id="ledger" class="table-scroll"></div>
+  </section>
+
+  <section class="wrap about" aria-labelledby="about-h">
+    <h2 id="about-h">What this is and is not</h2>
+    <p>It reads the official quota balances from the European Commission's TARIC database and the country split from Implementing Regulation (EU) 2026/1457. It does not file customs declarations, and a quota balance can change between one TARIC update and the next. Confirm the CN code and the quota with your customs agent before you rely on a result.</p>
+    <p>The past two quarters are a guide, not a forecast. The split for 2027 still needs a new implementing act, and a carried-over balance changes the size of each quarter.</p>
+    <p><a href="notes.html">Product notes, tests and sources</a></p>
+    <p><a href="https://github.com/JuliusPetersen/steel-quota-check">Source code on GitHub</a></p>
+    <p class="author">Built by Julius Petersen, MSc student at Nova SBE, Lisbon, for an application to Tacto. Not affiliated with or endorsed by Tacto or the European Commission. <a href="https://www.linkedin.com/in/julius-petersen-is">LinkedIn</a></p>
+  </section>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

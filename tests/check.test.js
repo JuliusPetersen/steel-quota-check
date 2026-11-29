@@ -88,3 +88,10 @@ test("bad input does not throw", () => {
     assert.doesNotThrow(() => checkLine(l, data, classify));
   }
 });
+
+test("two candidate categories: the riskier one is shown", () => {
+  const r = checkLine({ code: "7210 49 00", origin: "Türkiye", tonnes: 10, price: 800, clearance: "2027-01-10" }, data, classify);
+  assert.deepEqual(r.cats.sort(), ["4A", "4B"]);
+  assert.equal(r.status, "checked");
+  assert.match(r.text, /riskier|Same result/);
+});

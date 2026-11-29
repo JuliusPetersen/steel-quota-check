@@ -134,12 +134,20 @@ export function assessTiming(path, clearance, snapshot = SNAPSHOT) {
   const dayOne = steps.every((s) => ["2026-07-01", "2026-10-01"].every((k) => s.quota.quarters[k]?.days_to_exhaustion === 0));
   const when = d === 0 ? "on the opening day" : `on day ${d + 1} of the quarter`;
   if (dayOne) {
-    return { level: "high", text: `Gone on the opening day in Q3 and Q4 2026. Requests that day were cut pro rata, so even clearing ${when} is no guarantee.` };
+    return { level: "high", text: `Gone on the opening day in Q3 and Q4 2026, so a line cleared ${when} would have paid 50 %. Even on the opening day, requests exceeded the volume and were only partly allocated.` };
   }
-  if (closed === 2) return { level: "high", text: `In Q3 and Q4 2026 this quota was already used up ${when}.` };
-  if (closed === 1) return { level: "medium", text: `In one of the last two quarters this quota was used up ${when}.` };
-  if (unknown) return { level: "medium", text: `Open ${when} in Q3 2026. Q4 2026 has not reached that day yet.` };
-  return { level: "low", text: `In Q3 and Q4 2026 there was quota left ${when}.` };
+  if (closed === 2) return { level: "high", text: `A line cleared ${when} would have found no quota in Q3 or Q4 2026.` };
+  if (closed === 1) return { level: "medium", text: `A line cleared ${when} would have found quota in one of the last two quarters, not in the other.` };
+  if (unknown) return { level: "medium", text: `Quota was left ${when} in Q3 2026; Q4 2026 has not reached that day yet.` };
+  return { level: "low", text: `A line cleared ${when} would have found quota in both Q3 and Q4 2026.` };
+}
+
+export function dayText(h, qkey, snapshot = SNAPSHOT) {
+  if (!h) return "no data";
+  if (h.days_to_exhaustion === 0) return "used up on day 1";
+  if (h.days_to_exhaustion !== null && h.days_to_exhaustion !== undefined) return `used up on day ${h.days_to_exhaustion + 1}`;
+  const q = QUARTERS.find((x) => x.key === qkey);
+  return q && snapshot < q.end ? `still open on ${snapshot.slice(8, 10)}.${snapshot.slice(5, 7)}.` : "lasted the quarter";
 }
 
 export function importer(incoterm) {
@@ -180,39 +188,50 @@ export function fmtEur(v) {
 }
 
 // Full check of one line: { description, code, category (optional override), origin, melt, tonnes, price, incoterm, clearance }
-export function checkLine(line, data, classify) {
+// `classify(text, modelAttributes)` is the description classifier; `model` holds attributes from the LLM, if any.
+const RANK = { high: 3, medium: 2, low: 1, unknown: 0 };
+export function checkLine(line, data, classify, model) {
   const origin = normCountry(line.origin, data.countries);
   const melt = normCountry(line.melt, data.countries);
-  let cat = null, catSource = null, catNote = "";
-  if (line.category) { cat = line.category; catSource = "given"; }
+  let cats = [], catSource = null, catNote = "";
+  if (line.category) { cats = [line.category]; catSource = "given"; }
   else if (digits(line.code).length >= 8) {
     const r = categoryFromCode(line.code, data.categories);
-    if (r.status === "ok") { cat = r.category; catSource = "code"; }
-    else if (r.status === "needs_taric") { cat = r.candidates[0]; catSource = "code"; catNote = `This CN code splits into categories ${r.candidates.join(" and ")} by TARIC suffix. Shown: ${cat}. Give the 10-digit TARIC code to be sure.`; }
+    if (r.status === "ok") { cats = [r.category]; catSource = "code"; }
+    else if (r.status === "needs_taric") { cats = r.candidates; catSource = "code"; catNote = `This CN code splits into categories ${r.candidates.join(" and ")} by TARIC suffix. Both are checked; the 10-digit TARIC code settles it.`; }
     else if (r.status === "out_of_scope") return { origin, status: "out_of_scope", text: "This code is not in Annex I of Regulation (EU) 2026/1384, so no steel quota and no 50 % duty apply under it." };
   }
-  if (!cat && classify && line.description) {
-    const g = classify(line.description);
-    if (g.category) { cat = g.category; catSource = "description"; catNote = g.why; }
-    else if (g.outOfScope) return { origin, status: "out_of_scope", text: g.why };
+  if (!cats.length && classify && line.description) {
+    const g = classify(line.description, model);
+    if (g.category) { cats = g.candidates || [g.category]; catSource = model ? "description_ai" : "description"; catNote = g.why; }
+    else if (g.outOfScope) return { origin, status: "out_of_scope", catSource: model ? "description_ai" : "description", text: g.why + " Read from the description only; confirm with the CN code." };
     else return { origin, status: "unclassified", text: g.why || "Could not tell the product from the description. Add the CN code." };
   }
-  if (!cat) return { origin, status: "unclassified", text: "Add a CN code or a description." };
-  if (!origin) return { origin, cat, status: "no_origin", text: "Add the country of origin." };
-  const path = quotaPath(cat, origin, data);
+  if (!cats.length) return { origin, status: "unclassified", text: "Add a CN code or a description." };
+  if (!origin) return { origin, cat: cats[0], status: "no_origin", text: "Add the country of origin." };
+  const per = cats.map((cat) => {
+    const path = quotaPath(cat, origin, data);
+    const timing = path.kind === "path" || path.kind === "either"
+      ? (line.clearance ? assessTiming(path, line.clearance) : { level: "unknown", text: "Add the expected customs clearance date." })
+      : null;
+    return { cat, path, timing };
+  });
+  const worst = per.reduce((a, b) => (RANK[b.timing?.level] || 0) > (RANK[a.timing?.level] || 0) ? b : a);
+  const cat = worst.cat, path = worst.path;
   const category = data.categories.find((c) => c.id === cat);
-  const base = { origin, melt, cat, catName: category?.name, catSource, catNote };
+  const base = { origin, melt, cat, cats, catName: category?.name, catSource, catNote };
   if (path.kind === "exempt") return { ...base, status: "exempt", text: `${origin} is in the EEA. The steel measure does not apply.` };
   if (path.kind === "eu") return { ...base, status: "eu", text: "EU origin: no import, no quota." };
   if (path.kind === "none") return { ...base, status: "none", level: "high", text: `${origin} has no quota it can use in this category, so every tonne pays 50 %.` };
-  const timing = line.clearance ? assessTiming(path, line.clearance) : { level: "unknown", text: "Add the expected customs clearance date." };
   const value = (+line.tonnes || 0) * (+line.price || 0);
   return {
     ...base,
     status: "checked",
     path,
-    level: timing.level,
-    text: timing.text,
+    level: worst.timing.level,
+    text: worst.timing.text + (cats.length > 1
+      ? (per.every((p) => p.timing?.level === worst.timing.level) ? ` Same result for categories ${cats.join(" and ")}.` : ` Shown for category ${cat}, the riskier of ${cats.join(" and ")}.`)
+      : ""),
     importer: importer(line.incoterm),
     dutyAtRisk: value * DUTY,
     value,
