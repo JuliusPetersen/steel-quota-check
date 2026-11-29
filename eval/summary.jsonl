@@ -1,0 +1,4 @@
+{"set":"ebti_cases","extractor":"rules","n":117,"exact":49,"narrowed_to_two":27,"abstained":0,"wrong":41,"scope_errors":15}
+{"set":"ebti_cases","extractor":"llm","n":117,"exact":70,"narrowed_to_two":24,"abstained":0,"wrong":23,"scope_errors":8}
+{"set":"ebti_holdout","extractor":"rules","n":36,"exact":15,"narrowed_to_two":1,"abstained":3,"wrong":17,"scope_errors":7}
+{"set":"ebti_holdout","extractor":"llm","n":36,"exact":25,"narrowed_to_two":0,"abstained":0,"wrong":11,"scope_errors":2}

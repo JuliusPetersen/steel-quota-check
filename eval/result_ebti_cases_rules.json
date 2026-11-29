@@ -1,0 +1,1430 @@
+[
+ {
+  "ref": "DEBTI45816/24-2",
+  "code": "72085120100",
+  "want": "7",
+  "got": "7",
+  "cands": [
+   "7"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Plate over 10 mm, not in coils (quarto plate)."
+ },
+ {
+  "ref": "DEBTI45816/24-1",
+  "code": "72085191100",
+  "want": "7",
+  "got": "7",
+  "cands": [
+   "7"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Plate over 10 mm, not in coils (quarto plate)."
+ },
+ {
+  "ref": "DEBTI36685/23-1",
+  "code": "72089020",
+  "want": "7",
+  "got": "2",
+  "cands": [
+   "2"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Cold-rolled sheet."
+ },
+ {
+  "ref": "DEBTI55424/24-1",
+  "code": "72089080",
+  "want": "7",
+  "got": "7",
+  "cands": [
+   "7"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Plate over 10 mm, not in coils (quarto plate)."
+ },
+ {
+  "ref": "DEBTI28838/25-1",
+  "code": "72089080",
+  "want": "7",
+  "got": "7",
+  "cands": [
+   "7",
+   "1A"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-rolled sheet worked after rolling (ground, descaled, perforated) can fall under 7208 90, which the regulation puts in category 7. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI28535/25-1",
+  "code": "72089080",
+  "want": "7",
+  "got": "7",
+  "cands": [
+   "7",
+   "1A"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-rolled sheet worked after rolling (ground, descaled, perforated) can fall under 7208 90, which the regulation puts in category 7. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI28534/25-1",
+  "code": "72089080",
+  "want": "7",
+  "got": "7",
+  "cands": [
+   "7"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Plate over 10 mm, not in coils (quarto plate)."
+ },
+ {
+  "ref": "DEBTI28533/25-1",
+  "code": "72089080",
+  "want": "7",
+  "got": "7",
+  "cands": [
+   "7"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Plate over 10 mm, not in coils (quarto plate)."
+ },
+ {
+  "ref": "DEBTI6763/24-1",
+  "code": "72092690000",
+  "want": "2",
+  "got": "2",
+  "cands": [
+   "2"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Sheet under 3 mm; process not stated, assumed cold-rolled."
+ },
+ {
+  "ref": "DEBTI10796/24-1",
+  "code": "72103000",
+  "want": "4B",
+  "got": "4B",
+  "cands": [
+   "4B"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Electrolytically zinc-coated sheet."
+ },
+ {
+  "ref": "DEBTI10354/24-1",
+  "code": "72103000",
+  "want": "4B",
+  "got": "4B",
+  "cands": [
+   "4B"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Electrolytically zinc-coated sheet."
+ },
+ {
+  "ref": "DEBTI54188/24-1",
+  "code": "7210490030",
+  "want": "4A",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI49706/23-1",
+  "code": "7210490080",
+  "want": "4B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI54875/24-1",
+  "code": "7210490080",
+  "want": "4B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI16358/25-2",
+  "code": "7210490080",
+  "want": "4B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI21449/25-1",
+  "code": "7210490080",
+  "want": "4B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI53623/24-1",
+  "code": "7210490080",
+  "want": "4B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI53620/24-1",
+  "code": "7210610080",
+  "want": "4B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI28073/25-1",
+  "code": "7210610080",
+  "want": "4B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI923/24-1",
+  "code": "7210708091",
+  "want": "5",
+  "got": "7",
+  "cands": [
+   "7"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Plate over 10 mm, not in coils (quarto plate)."
+ },
+ {
+  "ref": "DEBTI49192/24-1",
+  "code": "72111400950",
+  "want": "1A",
+  "got": "1A",
+  "cands": [
+   "1A"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Hot-rolled sheet or strip. Process not stated; assumed hot-rolled at 3 mm or more."
+ },
+ {
+  "ref": "DEBTI24602/26-1",
+  "code": "7211140095",
+  "want": "1A",
+  "got": "1A",
+  "cands": [
+   "1A"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Hot-rolled sheet or strip. Process not stated; assumed hot-rolled at 3 mm or more."
+ },
+ {
+  "ref": "DEBTI24251/26-1",
+  "code": "72111900",
+  "want": "1A",
+  "got": "1A",
+  "cands": [
+   "1A"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Hot-rolled sheet or strip."
+ },
+ {
+  "ref": "DEBTI15631/24-2",
+  "code": "72112330",
+  "want": "2",
+  "got": "1A",
+  "cands": [
+   "1A"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-rolled sheet or strip."
+ },
+ {
+  "ref": "DEBTI17092/24-1",
+  "code": "72112330990",
+  "want": "2",
+  "got": "2",
+  "cands": [
+   "2"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Sheet under 3 mm; process not stated, assumed cold-rolled."
+ },
+ {
+  "ref": "DEBTI25990/24-1",
+  "code": "72142000",
+  "want": "13",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-rolled bar (merchant bars)."
+ },
+ {
+  "ref": "DEBTI25837/24-1",
+  "code": "72142000",
+  "want": "13",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-rolled bar (merchant bars)."
+ },
+ {
+  "ref": "DEBTI49192/24-2",
+  "code": "72149110900",
+  "want": "12",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI27884/25-1",
+  "code": "72149939",
+  "want": "12",
+  "got": "16",
+  "cands": [
+   "16"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Wire rod (non-alloy or other alloy)."
+ },
+ {
+  "ref": "DEBTI3115/24-1",
+  "code": "72149950",
+  "want": "12",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Hot-rolled bar (merchant bars)."
+ },
+ {
+  "ref": "DEBTI44140/23-1",
+  "code": "7215100000",
+  "want": "27",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI32143/26-1",
+  "code": "72155019",
+  "want": "27",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI27884/25-2",
+  "code": "72155019",
+  "want": "27",
+  "got": "out",
+  "cands": [],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy wire (7229) is not in Annex I. The Commission assesses adding it by 31 Dec 2026."
+ },
+ {
+  "ref": "DEBTI24914/26-1",
+  "code": "72155080000",
+  "want": "27",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI21425/26-1",
+  "code": "72155080",
+  "want": "27",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Stainless bar."
+ },
+ {
+  "ref": "DEBTI41996/23-1",
+  "code": "72159000",
+  "want": "12",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI45662/25-1",
+  "code": "72159000",
+  "want": "12",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI9139/26-1",
+  "code": "72159000900",
+  "want": "12",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Stainless bar."
+ },
+ {
+  "ref": "DEBTI25378/25-1",
+  "code": "72163110",
+  "want": "17",
+  "got": "24",
+  "cands": [
+   "24",
+   "26"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI44060/25-1",
+  "code": "7216911000",
+  "want": "out",
+  "got": "5",
+  "cands": [
+   "5"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Organic coated (painted) sheet."
+ },
+ {
+  "ref": "DEBTI7039/24-1",
+  "code": "7216918000",
+  "want": "out",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy section (7228 70)."
+ },
+ {
+  "ref": "DEBTI48446/25-1",
+  "code": "7216918000",
+  "want": "out",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI29706/26-1",
+  "code": "7216918000",
+  "want": "out",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy section (7228 70)."
+ },
+ {
+  "ref": "DEBTI20825/25-1",
+  "code": "7216918000",
+  "want": "out",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy section (7228 70)."
+ },
+ {
+  "ref": "DEBTI4299/24-1",
+  "code": "72169180",
+  "want": "out",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy section (7228 70)."
+ },
+ {
+  "ref": "DEBTI460/26-1",
+  "code": "72169180",
+  "want": "out",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI3788/26-1",
+  "code": "72169180",
+  "want": "out",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy section (7228 70)."
+ },
+ {
+  "ref": "DEBTI4174/25-1",
+  "code": "72169180",
+  "want": "out",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy section (7228 70)."
+ },
+ {
+  "ref": "DEBTI4157/25-1",
+  "code": "72169180",
+  "want": "out",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Alloy section (7228 70)."
+ },
+ {
+  "ref": "DEBTI9541/26-1",
+  "code": "72169180",
+  "want": "out",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "DEBTI44230/25-1",
+  "code": "7218991100",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Semi-finished steel (slabs, blooms, billets) is not in Annex I."
+ },
+ {
+  "ref": "DEBTI15343/24-1",
+  "code": "72199080",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9",
+   "8"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Stainless sheet; process not stated. Cold-rolled (9) is more common, hot-rolled is 8. Both are checked."
+ },
+ {
+  "ref": "DEBTI49729/25-1",
+  "code": "72199080",
+  "want": "9",
+  "got": "10",
+  "cands": [
+   "10"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-rolled stainless plate, over 10 mm, not in coils."
+ },
+ {
+  "ref": "DEBTI50071/25-1",
+  "code": "7220208190",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9",
+   "8"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Stainless sheet; process not stated. Cold-rolled (9) is more common, hot-rolled is 8. Both are checked."
+ },
+ {
+  "ref": "DEBTI10233/26-1",
+  "code": "7220902090",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9",
+   "8"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Stainless flat product worked after rolling (ground, polished, perforated) usually falls under 7219 90 or 7220 90, category 9. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI15341/24-1",
+  "code": "72209080",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9",
+   "8"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Stainless flat product worked after rolling (ground, polished, perforated) usually falls under 7219 90 or 7220 90, category 9. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI33734/24-1",
+  "code": "72209080",
+  "want": "9",
+  "got": "22",
+  "cands": [
+   "22",
+   "26"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI42547/25-1",
+  "code": "72209080",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9",
+   "8"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Stainless flat product worked after rolling (ground, polished, perforated) usually falls under 7219 90 or 7220 90, category 9. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI36304/23-1",
+  "code": "72209080900",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9",
+   "8"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Stainless sheet; process not stated. Cold-rolled (9) is more common, hot-rolled is 8. Both are checked."
+ },
+ {
+  "ref": "DEBTI42196/25-1",
+  "code": "72209080900",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Cold-rolled stainless sheet or strip."
+ },
+ {
+  "ref": "DEBTI3091/25-1",
+  "code": "72222031000",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless bar."
+ },
+ {
+  "ref": "DEBTI33125/25-1",
+  "code": "72222031",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless bar."
+ },
+ {
+  "ref": "DEBTI3115/25-1",
+  "code": "7222208100",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless bar."
+ },
+ {
+  "ref": "DEBTI27724/24-1",
+  "code": "72223097",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless bar."
+ },
+ {
+  "ref": "DEBTI45929/25-1",
+  "code": "72223097",
+  "want": "14",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI44627/24-1",
+  "code": "7222309790",
+  "want": "14",
+  "got": "27",
+  "cands": [
+   "27"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Cold-finished (drawn, peeled, ground) bar."
+ },
+ {
+  "ref": "DEBTI27362/26-1",
+  "code": "72224050",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI40802/25-1",
+  "code": "72224090",
+  "want": "14",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Section under 80 mm or other shape (merchant bars and light sections)."
+ },
+ {
+  "ref": "DEBTI40812/25-1",
+  "code": "72224090",
+  "want": "14",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Section under 80 mm or other shape (merchant bars and light sections)."
+ },
+ {
+  "ref": "DEBTI26892/25-1",
+  "code": "72224090",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI16130/25-1",
+  "code": "72224090900",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI16133/25-1",
+  "code": "72224090900",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI16134/25-1",
+  "code": "72224090900",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI42639/26-1",
+  "code": "7222409090",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI39716/24-1",
+  "code": "72224090900",
+  "want": "14",
+  "got": "14",
+  "cands": [
+   "14"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless section."
+ },
+ {
+  "ref": "DEBTI8838/26-1",
+  "code": "73042300200",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI6012/25-1",
+  "code": "73043120",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI9996/25-1",
+  "code": "7304312030",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI17827/24-1",
+  "code": "73043120300",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI6906/25-1",
+  "code": "7304318030",
+  "want": "24",
+  "got": "20",
+  "cands": [
+   "20",
+   "24"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Threaded or galvanised tube up to 168.3 mm: welded means 20, seamless 24. Not stated."
+ },
+ {
+  "ref": "DEBTI50018/25-1",
+  "code": "7304318030",
+  "want": "24",
+  "got": "13",
+  "cands": [
+   "13"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Reinforcing bar."
+ },
+ {
+  "ref": "DEBTI608/26-1",
+  "code": "7304318030",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI60737/24-1",
+  "code": "73043982",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24",
+   "26"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI25876/25-1",
+  "code": "7304398230",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI635/25-1",
+  "code": "7304398230",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI16424/24-1",
+  "code": "73044100",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22",
+   "26"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI31322/25-1",
+  "code": "7304410090",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22",
+   "26"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI29630/25-1",
+  "code": "7304410090",
+  "want": "22",
+  "got": "out",
+  "cands": [],
+  "ok": false,
+  "exact": false,
+  "why": "Finished or semi-finished article (fasteners, castings, forgings, parts). Not in Annex I today; the Commission must assess downstream products by 30 June 2027."
+ },
+ {
+  "ref": "DEBTI50022/25-1",
+  "code": "7304410090",
+  "want": "22",
+  "got": "13",
+  "cands": [
+   "13"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Reinforcing bar."
+ },
+ {
+  "ref": "DEBTI29938/26-1",
+  "code": "73044983",
+  "want": "22",
+  "got": "24",
+  "cands": [
+   "24",
+   "26"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI60727/24-1",
+  "code": "73044983",
+  "want": "22",
+  "got": "24",
+  "cands": [
+   "24",
+   "26"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI1643/26-1",
+  "code": "7304498390",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless stainless tube."
+ },
+ {
+  "ref": "DEBTI43260/25-1",
+  "code": "73045181",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI28789/25-1",
+  "code": "73045982",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI28805/25-1",
+  "code": "73045982",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI32978/25-1",
+  "code": "73045982300",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI37071/24-1",
+  "code": "73053100",
+  "want": "25B",
+  "got": "25B",
+  "cands": [
+   "25B"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Large welded tube over 406.4 mm, not line pipe."
+ },
+ {
+  "ref": "DEBTI56310/24-1",
+  "code": "73063012000",
+  "want": "26",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "DEBTI15439/25-1",
+  "code": "73063012000",
+  "want": "26",
+  "got": "24",
+  "cands": [
+   "24",
+   "26"
+  ],
+  "ok": true,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI20545/25-1",
+  "code": "7306301200",
+  "want": "26",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "DEBTI17473/26-1",
+  "code": "73064080",
+  "want": "26",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "DEBTI17448/25-1",
+  "code": "7306502100",
+  "want": "26",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "DEBTI33363/25-2",
+  "code": "73065080000",
+  "want": "26",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "DEBTI46884/25-2",
+  "code": "73065080",
+  "want": "26",
+  "got": "20",
+  "cands": [
+   "20"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Welded non-alloy tube up to 168.3 mm, threaded, socketed or galvanised (7306 30 41 to 77)."
+ },
+ {
+  "ref": "DEBTI50400/25-1",
+  "code": "73066110",
+  "want": "21",
+  "got": "21",
+  "cands": [
+   "21"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Welded square or rectangular hollow section."
+ },
+ {
+  "ref": "DEBTI18013/26-1",
+  "code": "73066110",
+  "want": "21",
+  "got": "21",
+  "cands": [
+   "21"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Welded square or rectangular hollow section."
+ },
+ {
+  "ref": "DEBTI51374/25-1",
+  "code": "73066199000",
+  "want": "21",
+  "got": "24",
+  "cands": [
+   "24",
+   "26"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Tube, but not stated whether seamless or welded. Both quotas are checked."
+ },
+ {
+  "ref": "DEBTI56316/24-1",
+  "code": "73066199000",
+  "want": "21",
+  "got": "21",
+  "cands": [
+   "21"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Welded square or rectangular hollow section."
+ },
+ {
+  "ref": "ATBTI2026000191-DEC",
+  "code": "7208512090",
+  "want": "7",
+  "got": "1A",
+  "cands": [
+   "1A"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-rolled sheet or strip."
+ },
+ {
+  "ref": "ATBTI2025000610-DEC",
+  "code": "7218992000",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Semi-finished steel (slabs, blooms, billets) is not in Annex I."
+ },
+ {
+  "ref": "ATBTI2026000258-DEC",
+  "code": "7226997096",
+  "want": "4B",
+  "got": "2",
+  "cands": [
+   "2"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Sheet under 3 mm; process not stated, assumed cold-rolled."
+ },
+ {
+  "ref": "ATBTI2024000666-DEC",
+  "code": "7228608090",
+  "want": "12",
+  "got": "7",
+  "cands": [
+   "7",
+   "1A"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-rolled sheet worked after rolling (ground, descaled, perforated) can fall under 7208 90, which the regulation puts in category 7. Both quotas are checked."
+ },
+ {
+  "ref": "ATBTI2024000022-DEC",
+  "code": "7304318030",
+  "want": "24",
+  "got": "out",
+  "cands": [],
+  "ok": false,
+  "exact": false,
+  "why": "Finished or semi-finished article (fasteners, castings, forgings, parts). Not in Annex I today; the Commission must assess downstream products by 30 June 2027."
+ },
+ {
+  "ref": "ATBTI2024000023-DEC",
+  "code": "7304410090",
+  "want": "22",
+  "got": "out",
+  "cands": [],
+  "ok": false,
+  "exact": false,
+  "why": "Finished or semi-finished article (fasteners, castings, forgings, parts). Not in Annex I today; the Commission must assess downstream products by 30 June 2027."
+ },
+ {
+  "ref": "ATBTI2026000326-DEC",
+  "code": "7304598380",
+  "want": "24",
+  "got": "22",
+  "cands": [
+   "22"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Seamless stainless tube."
+ },
+ {
+  "ref": "ATBTI2025000014-DEC",
+  "code": "7305120000",
+  "want": "25A",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "ATBTI2025000432-DEC",
+  "code": "73063072",
+  "want": "20",
+  "got": "20",
+  "cands": [
+   "20"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Welded non-alloy tube up to 168.3 mm, threaded, socketed or galvanised (7306 30 41 to 77)."
+ }
+]

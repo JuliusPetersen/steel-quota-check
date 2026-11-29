@@ -17,21 +17,24 @@ export function sizes(t) {
   const out = {};
   let m = t.match(/(\d+(?:[.,]\d+)?)\s*(?:mm)?\s*[x×*]\s*(\d+(?:[.,]\d+)?)(?:\s*(?:mm)?\s*[x×*]\s*(\d+(?:[.,]\d+)?))?/i);
   if (m) out.dims = [m[1], m[2], m[3]].filter(Boolean).map(num);
-  m = t.match(/(?:\bt\s*=?\s*|stärke\s*|dicke\s*|thickness\s*|\bs\s*=\s*)(\d+(?:[.,]\d+)?)/i) || t.match(/(\d+(?:[.,]\d+)?)\s*mm\b(?!\s*[x×*])/i);
+  const gap = "\\s*(?:von|of|:|=)?\\s*(?:mehr als|more than|über|ca\\.?|etwa)?\\s*";
+  m = t.match(new RegExp("(?:\\bt\\s*=|stärke|dicke|wanddicke|wall thickness|thickness)" + gap + "(\\d+(?:[.,]\\d+)?)", "i")) || t.match(/(\d+(?:[.,]\d+)?)\s*mm\b(?!\s*[x×*])/i);
   if (m) out.thickness = num(m[1]);
-  m = t.match(/(?:ø|⌀|dm\.?|durchmesser|diameter|\bd\s*=?\s*|\bod\s*)(\d+(?:[.,]\d+)?)/i);
+  m = t.match(new RegExp("(?:ø|⌀|außendurchmesser|aussendurchmesser|outside diameter|outer diameter|durchmesser|diameter|\\bod\\b)" + gap + "(\\d+(?:[.,]\\d+)?)", "i"));
   if (m) out.diameter = num(m[1]);
-  m = t.match(/(?:breite|width|\bb\s*=?\s*)(\d+(?:[.,]\d+)?)/i);
+  m = t.match(new RegExp("(?:breite|width)" + gap + "(\\d+(?:[.,]\\d+)?)", "i"));
   if (m) out.width = num(m[1]);
   return out;
 }
 
 export function extract(text) {
   const t = ` ${String(text || "").toLowerCase()} `;
-  const a = { type: steelType(t), coil: has(t, /coil|\bband\b|bandstahl|\brolle\b|\bstrip\b|spaltband/) };
+  const a = { type: steelType(t), coil: has(t, /nicht in rollen|not in coils|tafel|platten?\b|grobblech|quarto|zugeschnitten|cut[- ]to[- ]length/) ? false : has(t, /coil|\bband\b|bandstahl|in rollen|\brolle\b|\bstrip\b|spaltband/) };
+  a.plate = has(t, /grobblech|quartoblech|heavy plate|quarto|\bplate\b|blechtafel|\btafeln?\b/);
   if (has(t, /spundwand|sheet pil/)) a.form = "sheet_piling";
-  else if (has(t, /schiene|\brail\b|weichen|fishplate|lasche/)) a.form = "rail";
-  else if (has(t, /schraube|mutter|bolzen|\bbolt|\bnut\b|screw|washer|scheibe|niet|rivet|feder|spring|kette|chain|gussteil|casting|schmiedeteil|forging|guss\b|flansch|flange|fitting|bogen\b|elbow|zeichnungsteil|drawing part|baugruppe|assembly|stahlbau|konstruktion|structure|behälter|tank/)) a.form = "article";
+  else if (has(t, /eisenbahnschiene|\bschienen?\b|\brails?\b|weichenzunge|fishplate|schienenlasche/) && !has(t, /stromschiene|kupferschiene|führungsschiene|guide rail|profilschiene/)) a.form = "rail";
+  else if (has(t, /halbzeug|vorblock|vormaterial|brammen?\b|knüppel|\bbillets?\b|\bblooms?\b|\bslabs?\b|semi-finished|ingot|rohblock/)) a.form = "semi";
+  else if (has(t, /schraube|\bmuttern?\b|\bbolzen\b|\bbolts?\b|\bnuts?\b|screws?\b|washers?\b|unterlegscheibe|\bniete?n?\b|rivets?\b|druckfeder|zugfeder|\bsprings?\b|\bketten?\b|\bchains?\b|gussteil|castings?\b|schmiedeteil|forgings?\b|flansche?\b|flanges?\b|fittings?\b|rohrbogen|elbows?\b|zeichnungsteil|baugruppe|assembly|stahlkonstruktion|behälter|\btanks?\b/)) a.form = "article";
   else if (has(t, /rohr|tube|pipe|hohlprofil|hollow section|\bmsh\b|\bvkt\b|vierkantrohr|rechteckrohr|quadratrohr/)) a.form = "tube";
   else if (has(t, /walzdraht|wire rod|drahtstab|maschinendraht/)) a.form = "wire_rod";
   else if (has(t, /draht|\bwire\b/)) a.form = "wire";
@@ -39,12 +42,13 @@ export function extract(text) {
   else if (has(t, /\bhea\b|\bheb\b|\bhem\b|\bipe\b|\bipn\b|\bupn?\b|\bupe\b|\bhe ?\d|i-?träger|h-?träger|u-?profil|u-?stahl|träger|beam|channel|winkel|angle|\bl-?profil|t-?profil|t-?stahl|section|profil/)) a.form = "section";
   else if (has(t, /betonstahl|rebar|bewehrung|baustahlmatte|b500|bst\s?500/)) a.form = "rebar";
   else if (has(t, /rund|round|stab|stange|\bbar\b|bars|vierkant|sechskant|hexagon|square bar|blankstahl|bright bar|welle|shaft/)) a.form = "bar";
-  a.rebar = has(t, /betonstahl|rebar|bewehrung|gerippt|ribbed|b500|bst\s?500/);
+  a.rebar = has(t, /betonstahl|betonstab|rebar|bewehrung|gerippt|rippen|ribbed|b500|bst\s?500/);
   a.process = has(t, /kaltgewalzt|cold[- ]rolled|\bcr\b|\bdc0\d\b|kaltband/) ? "cold_rolled"
     : has(t, /warmgewalzt|hot[- ]rolled|\bhr\b|warmband|\bs\d{3}/) ? "hot_rolled"
     : has(t, /gezogen|drawn|blank|bright|geschält|peeled|geschliffen|ground|kaltgefertigt|cold[- ]finished|\bh9\b|\bh11\b|\bh10\b/) ? "cold_finished"
     : has(t, /geschmiedet|forged/) ? "forged"
-    : has(t, /kaltgeformt|cold[- ]formed|abgekantet|gekantet/) ? "cold_formed" : null;
+    : has(t, /kaltgeformt|kalt geformt|cold[- ]formed|abgekantet|gekantet|aus flachgewalzten|from flat[- ]rolled|kaltprofil|rollprofiliert|roll[- ]formed/) ? "cold_formed" : null;
+  if (has(t, /kaltgeformt|kalt geformt|cold[- ]formed|aus flachgewalzten|from flat[- ]rolled|kaltprofil|rollprofiliert|roll[- ]formed/) && a.process !== "cold_formed" && has(t, /profil|section/)) a.process = "cold_formed";
   a.coating = has(t, /weißblech|tinplate|verzinnt|tinned|\betp\b|\becc[s]?\b|chromed tin-free|tfs/) ? "tin"
     : has(t, /lackiert|bandbeschichtet|organic|painted|coil[- ]coated|pre[- ]?painted|\bpp?gi\b|kunststoffbeschichtet/) ? "organic"
     : has(t, /elektrolytisch verzinkt|electro[- ]?galv|\bzne\b|\bdc0\d\s*\+?ze/) ? "electro_zinc"
@@ -54,6 +58,7 @@ export function extract(text) {
   a.goes = has(t, /kornorientiert(?! nicht)|grain[- ]oriented|\bgoes\b|\bcrgo\b/) && !has(t, /nicht kornorientiert|non[- ]oriented/);
   a.seamless = has(t, /nahtlos|seamless|\bsmls\b/) ? true : has(t, /geschweißt|welded|\berw\b|längsnaht|spiral|\bhfi\b|\bsaw\b/) ? false : null;
   a.threaded = has(t, /gewinde|threaded|muffe|socket|\bgas(rohr)?\b|siederohr|en 10255|din 2440/);
+  a.worked = has(t, /geschliffen|entzundert|poliert|gelocht|perforiert|ground\b|polished|perforated|descaled|gebürstet|brushed|geprägt|embossed/);
   a.linePipe = has(t, /line pipe|leitungsrohr|api 5l|pipeline/);
   a.hollow =has(t, /hohlprofil|hollow section|\bmsh\b|vierkantrohr|rechteckrohr|quadratrohr|\brhs\b|\bshs\b|en 10219|en 10210/);
   Object.assign(a, sizes(t));
@@ -64,6 +69,7 @@ export function extract(text) {
 export function mapToCategory(a) {
   const why = [];
   if (!a.form) return { category: null, why: "No product form found (sheet, bar, wire, tube, section)." };
+  if (a.form === "semi") return { outOfScope: true, why: "Semi-finished steel (slabs, blooms, billets) is not in Annex I." };
   if (a.form === "article") return { outOfScope: true, why: "Finished or semi-finished article (fasteners, castings, forgings, parts). Not in Annex I today; the Commission must assess downstream products by 30 June 2027." };
   if (a.form === "sheet_piling") return { category: "18", why: "Sheet piling." };
   if (a.form === "rail") return { category: "19", why: "Railway material." };
@@ -76,22 +82,27 @@ export function mapToCategory(a) {
     return { category: "28", why: "Non-alloy wire." + (st ? "" : " Steel type not stated; assumed non-alloy.") };
   }
   if (a.form === "tube") {
-    if (a.hollow) return { category: st === "stainless" ? "26" : "21", why: st === "stainless" ? "Welded stainless hollow section (7306 40 or 69), counted in other welded pipes." : "Square or rectangular hollow section." };
     if (a.seamless === true) return st === "stainless" ? { category: "22", why: "Seamless stainless tube." } : { category: "24", why: "Seamless tube, not stainless." };
+    if (a.hollow) return { category: "21", why: "Welded square or rectangular hollow section." };
     const od = a.diameter || (a.dims && a.dims[0]);
     if (a.seamless === false && od > 406.4) {
       return a.linePipe ? { category: "25A", why: "Large welded line pipe for oil or gas, over 406.4 mm." } : { category: "25B", why: "Large welded tube over 406.4 mm, not line pipe." };
     }
-    if (a.threaded && st !== "stainless") return { category: "20", why: "Threaded or socketed welded pipe (gas pipe)." };
+    const small = !od || od <= 168.3;
+    if (a.seamless !== true && st !== "stainless" && small && (a.threaded || a.coating === "zinc" || a.coating === "electro_zinc")) {
+      return a.seamless === false
+        ? { category: "20", why: "Welded non-alloy tube up to 168.3 mm, threaded, socketed or galvanised (7306 30 41 to 77)." }
+        : { category: "20", candidates: ["20", "24"], why: "Threaded or galvanised tube up to 168.3 mm: welded means 20, seamless 24. Not stated." };
+    }
     if (a.seamless === false) return { category: "26", why: "Other welded tube." };
-    return { category: null, why: "Tube found but not whether seamless or welded." };
+    return { category: st === "stainless" ? "22" : "24", candidates: st === "stainless" ? ["22", "26"] : ["24", "26"], why: "Tube, but not stated whether seamless or welded. Both quotas are checked." };
   }
   if (a.form === "section") {
     if (st === "stainless") return { category: "14", why: "Stainless section." };
     if (a.process === "cold_formed") return { outOfScope: true, why: "Cold-formed sections (7216 61 to 69) are not in Annex I." };
     const h = a.dims ? a.dims[0] : a.diameter;
-    const big = /\b(he|ipe|ipn|upn?|upe|hea|heb|hem)\s?-?(\d{2,4})/i.exec(a._text || "");
-    const height = big ? +big[2] : h;
+    const big = /\b(he|ipe|ipn|upn?|upe|hea|heb|hem|u-?profil|i-?profil|h-?profil|u-?stahl|i-?träger|h-?träger)\s?-?\s?(\d{2,4})/i.exec(a._text || "") || /(?:höhe|height)\s*(?:von|of)?\s*(\d{2,4})/i.exec(a._text || "");
+    const height = big ? +(big[2] || big[1]) : h;
     if (st === "alloy") return { category: "12", why: "Alloy section (7228 70)." };
     if (height >= 80) return { category: "17", why: "U, I or H section, 80 mm or more high." };
     return { category: "12", why: "Section under 80 mm or other shape (merchant bars and light sections)." };
@@ -100,7 +111,8 @@ export function mapToCategory(a) {
     if (st === "stainless") return { category: "14", why: "Stainless bar." };
     if (a.process === "forged") return { outOfScope: true, why: "Forged bars (7214 10, 7228 40) are not in Annex I. The Commission assesses adding them by 31 Dec 2026." };
     if (a.process === "cold_finished") return { category: "27", why: "Cold-finished (drawn, peeled, ground) bar." };
-    return { category: "12", why: "Hot-rolled bar (merchant bars)." + (a.process ? "" : " Process not stated; assumed hot-rolled.") };
+    if (a.process === "hot_rolled") return { category: "12", why: "Hot-rolled bar (merchant bars)." };
+    return { category: "12", candidates: ["12", "27"], why: "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked." };
   }
   if (a.form === "flat") {
     const thick = a.thickness ?? (a.dims ? Math.min(...a.dims) : undefined);
@@ -109,19 +121,22 @@ export function mapToCategory(a) {
     const narrow = width !== undefined && width > 0 && width < 600;
     if (a.coating === "tin") return { category: "6", why: "Tin mill product." };
     if (a.coating === "organic") return { category: "5", why: "Organic coated (painted) sheet." };
-    if (a.electrical) {
+    if (a.electrical && (a._text ? /elektro|electrical|motorenblech|dynamo|m\d{3}-\d{2}|kornorient|grain/i.test(a._text) : true)) {
       if (a.goes) return { outOfScope: true, why: "Grain-oriented electrical steel is not in Annex I." };
       return st === "alloy" || !st ? { category: "3B", why: "Non-oriented electrical sheet, alloy (silicon) grade." } : { category: "3A", why: "Electrical sheet, non-alloy." };
     }
     if (st === "stainless") {
       if (a.process === "cold_rolled") return { category: "9", why: "Cold-rolled stainless sheet or strip." };
-      if (!a.coil && thick > 10 && !narrow) return { category: "10", why: "Hot-rolled stainless plate, over 10 mm, not in coils." };
-      return { category: a.process === "hot_rolled" ? "8" : "9", why: a.process === "hot_rolled" ? "Hot-rolled stainless sheet or strip." : "Stainless sheet; process not stated, assumed cold-rolled (most common under 3 mm)." };
+      if (a.coil !== true && thick > 10 && !narrow) return { category: "10", why: "Hot-rolled stainless plate, over 10 mm, not in coils." };
+      if (a.process === "hot_rolled" && !a.worked) return { category: "8", why: "Hot-rolled stainless sheet or strip." };
+      return { category: "9", candidates: ["9", "8"], why: a.worked ? "Stainless flat product worked after rolling (ground, polished, perforated) usually falls under 7219 90 or 7220 90, category 9. Both quotas are checked." : "Stainless sheet; process not stated. Cold-rolled (9) is more common, hot-rolled is 8. Both are checked." };
     }
-    if (a.coating === "zinc" || a.coating === "electro_zinc") return { category: a.coating === "electro_zinc" ? "4B" : "4A", why: a.coating === "electro_zinc" ? "Electrolytically zinc-coated sheet." : "Metallic (hot-dip) coated sheet. 4A or 4B depends on the TARIC suffix; check the code." };
+    if (a.coating === "electro_zinc") return { category: "4B", why: "Electrolytically zinc-coated sheet." };
+    if (a.coating === "zinc") return { category: "4A", candidates: ["4A", "4B"], why: "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it." };
     if (a.coating === "clad") return { category: "7", why: "Clad plate (7210 90 30)." };
     if (a.process === "cold_rolled") return { category: "2", why: "Cold-rolled sheet." };
-    if (!a.coil && thick > 10) return { category: "7", why: "Plate over 10 mm, not in coils (quarto plate)." };
+    if (!narrow && a.coil !== true && (thick > 10 || (a.plate && thick === undefined))) return { category: "7", why: "Plate over 10 mm, not in coils (quarto plate)." };
+    if (a.worked && a.process !== "cold_rolled") return { category: "7", candidates: ["7", "1A"], why: "Hot-rolled sheet worked after rolling (ground, descaled, perforated) can fall under 7208 90, which the regulation puts in category 7. Both quotas are checked." };
     if (a.process === "hot_rolled" || thick >= 3) return { category: "1A", why: "Hot-rolled sheet or strip." + (a.process ? "" : " Process not stated; assumed hot-rolled at 3 mm or more.") };
     if (thick !== undefined && thick < 3) return { category: "2", why: "Sheet under 3 mm; process not stated, assumed cold-rolled." };
     return { category: null, why: "Flat product found but not whether hot- or cold-rolled or coated." };
@@ -129,8 +144,21 @@ export function mapToCategory(a) {
   return { category: null, why: "Could not map the product." };
 }
 
-export function classify(text) {
-  const a = extract(text);
+// Facts the rules read reliably from keywords; the model is not asked for them or tends to over-set them.
+const RULE_ONLY = ["plate", "rebar", "hollow", "threaded", "linePipe", "electrical", "goes", "worked"];
+const MODEL_FIELDS = ["form", "type", "process", "coating", "coil", "seamless", "thickness", "width", "diameter"];
+
+export function merge(rules, model) {
+  const a = { ...rules };
+  for (const k of MODEL_FIELDS) if (model && model[k] !== undefined && model[k] !== null) a[k] = model[k];
+  if (["semi", "rail", "sheet_piling"].includes(rules.form)) a.form = rules.form;
+  if (rules.process === "cold_formed") a.process = "cold_formed";
+  for (const k of RULE_ONLY) a[k] = rules[k];
+  return a;
+}
+
+export function classify(text, model) {
+  const a = model ? merge(extract(text), model) : extract(text);
   a._text = String(text || "");
   const r = mapToCategory(a);
   return { ...r, attributes: a };

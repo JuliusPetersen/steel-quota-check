@@ -1,0 +1,425 @@
+[
+ {
+  "ref": "DEBTI2874/17-1",
+  "code": "73011000",
+  "want": "18",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Section under 80 mm or other shape (merchant bars and light sections)."
+ },
+ {
+  "ref": "DEBTI46621/20-1",
+  "code": "73021022",
+  "want": "19",
+  "got": "19",
+  "cands": [
+   "19"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Railway material."
+ },
+ {
+  "ref": "DEBTI54299/19-1",
+  "code": "73021050",
+  "want": "19",
+  "got": "19",
+  "cands": [
+   "19"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Railway material."
+ },
+ {
+  "ref": "DEBTI14230/19-1",
+  "code": "73023000",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Finished or semi-finished article (fasteners, castings, forgings, parts). Not in Annex I today; the Commission must assess downstream products by 30 June 2027."
+ },
+ {
+  "ref": "DEBTI4977/19-1",
+  "code": "73024000000",
+  "want": "19",
+  "got": "19",
+  "cands": [
+   "19"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Railway material."
+ },
+ {
+  "ref": "DEBTI1835/22-1",
+  "code": "73041910",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI2257/22-1",
+  "code": "73041930",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "DEBTI2273/22-1",
+  "code": "73041930",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "ATBTID2019000601-0",
+  "code": "7215900090",
+  "want": "12",
+  "got": "27",
+  "cands": [
+   "27"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Cold-finished (drawn, peeled, ground) bar."
+ },
+ {
+  "ref": "ATBTI2023000390-DEC",
+  "code": "7216911000",
+  "want": "out",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "ATBTI2023000155-DEC",
+  "code": "72199080",
+  "want": "9",
+  "got": "9",
+  "cands": [
+   "9"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Cold-rolled stainless sheet or strip."
+ },
+ {
+  "ref": "ATBTID2019000056-4",
+  "code": "72209080",
+  "want": "9",
+  "got": "8",
+  "cands": [
+   "8"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-rolled stainless sheet or strip."
+ },
+ {
+  "ref": "ATBTI2021000073-DEC",
+  "code": "7223009100",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless wire (7223) is not in Annex I. The Commission assesses adding it by 31 Dec 2026."
+ },
+ {
+  "ref": "ATBTI2017/000701",
+  "code": "73043120",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "ATBTI2017/000702",
+  "code": "73043120",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "ATBTID2019000388-8",
+  "code": "7304312020",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "ATBTID2019000602-9",
+  "code": "7304318030",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "ATBTID2019000598-7",
+  "code": "7304518120",
+  "want": "24",
+  "got": "24",
+  "cands": [
+   "24"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless tube, not stainless."
+ },
+ {
+  "ref": "ATBTI2022000477-DEC",
+  "code": "7306307280",
+  "want": "20",
+  "got": "13",
+  "cands": [
+   "13"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Reinforcing bar."
+ },
+ {
+  "ref": "ATBTID2019000191-4",
+  "code": "7306307280",
+  "want": "20",
+  "got": "13",
+  "cands": [
+   "13"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Reinforcing bar."
+ },
+ {
+  "ref": "ATBTID2019000172-4",
+  "code": "7306307780",
+  "want": "20",
+  "got": "12",
+  "cands": [
+   "12"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Section under 80 mm or other shape (merchant bars and light sections)."
+ },
+ {
+  "ref": "ATBTID2019000537-0",
+  "code": "7306402000",
+  "want": "26",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "ATBTI2022000752-DEC",
+  "code": "7306402000",
+  "want": "26",
+  "got": "26",
+  "cands": [
+   "26"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Other welded tube."
+ },
+ {
+  "ref": "IEBTI21NT-14-1220-DEC",
+  "code": "7217201000",
+  "want": "28",
+  "got": "12",
+  "cands": [
+   "12",
+   "27"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Bar, but not stated whether hot-rolled (12) or cold-finished (27). Both quotas are checked."
+ },
+ {
+  "ref": "IEBTIIENEN004-2024-BTI259",
+  "code": "7223001900",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless wire (7223) is not in Annex I. The Commission assesses adding it by 31 Dec 2026."
+ },
+ {
+  "ref": "IEBTIIENEN004-2026-BTI295",
+  "code": "72251990",
+  "want": "3B",
+  "got": "5",
+  "cands": [
+   "5"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Organic coated (painted) sheet."
+ },
+ {
+  "ref": "IEBTIIENEN004-2026-BTI294",
+  "code": "72251990",
+  "want": "3B",
+  "got": "4A",
+  "cands": [
+   "4A",
+   "4B"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Hot-dip coated sheet. 4A covers one chemistry (TARIC suffix 20 or 30), 4B the rest. Both quotas are checked; give the 10-digit code to narrow it."
+ },
+ {
+  "ref": "IEBTIIENEN004-2026-BTI73",
+  "code": "72230019",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless wire (7223) is not in Annex I. The Commission assesses adding it by 31 Dec 2026."
+ },
+ {
+  "ref": "IEBTI21NT-14-1378-DEC",
+  "code": "7223001900",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Stainless wire (7223) is not in Annex I. The Commission assesses adding it by 31 Dec 2026."
+ },
+ {
+  "ref": "IEBTIIENEN004-2024-BTI258",
+  "code": "7304410090",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless stainless tube."
+ },
+ {
+  "ref": "IEBTIIENEN004-2024-BTI308",
+  "code": "7304410090",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless stainless tube."
+ },
+ {
+  "ref": "IEBTI18NT-14-6153-01",
+  "code": "7304410090",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless stainless tube."
+ },
+ {
+  "ref": "IEBTI18NT-14-6153-02",
+  "code": "7304410090",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless stainless tube."
+ },
+ {
+  "ref": "IEBTIIENEN004-2021-BTI195",
+  "code": "7304410090",
+  "want": "22",
+  "got": "22",
+  "cands": [
+   "22"
+  ],
+  "ok": true,
+  "exact": true,
+  "why": "Seamless stainless tube."
+ },
+ {
+  "ref": "IEBTI20NT-14-9239-DEC",
+  "code": "7304499390",
+  "want": "out",
+  "got": "out",
+  "cands": [],
+  "ok": true,
+  "exact": true,
+  "why": "Finished or semi-finished article (fasteners, castings, forgings, parts). Not in Annex I today; the Commission must assess downstream products by 30 June 2027."
+ },
+ {
+  "ref": "IEBTI19NT-14-8700",
+  "code": "7306301100",
+  "want": "out",
+  "got": "20",
+  "cands": [
+   "20"
+  ],
+  "ok": false,
+  "exact": false,
+  "why": "Welded non-alloy tube up to 168.3 mm, threaded, socketed or galvanised (7306 30 41 to 77)."
+ }
+]
