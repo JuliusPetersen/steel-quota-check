@@ -24,6 +24,7 @@ const ALIASES = {
   ch: "Switzerland", indonesien: "Indonesia", "südafrika": "South Africa", serbien: "Serbia", "nordmazedonien": "North Macedonia",
   kasachstan: "Kazakhstan", "saudi-arabien": "Saudi Arabia", malaysia: "Malaysia", moldau: "Moldova", algerien: "Algeria",
   australien: "Australia", argentinien: "Argentina", singapur: "Singapore", norwegen: "Norway", island: "Iceland",
+  russland: "Russia", "russian federation": "Russia", ru: "Russia", belarus: "Belarus", weißrussland: "Belarus", by: "Belarus",
   deutschland: "Germany", de: "Germany", italien: "Italy", spanien: "Spain", polen: "Poland", frankreich: "France",
 };
 
@@ -60,6 +61,7 @@ const listed = (table, country, cat) => {
 // Which quotas a line from `country` in category `cat` can draw on, in the order an importer would use them.
 export function quotaPath(cat, country, data) {
   if (EEA.includes(country)) return { kind: "exempt", steps: [] };
+  if (["Russia", "Belarus"].includes(country)) return { kind: "banned", steps: [] };
   if (EU.includes(country)) return { kind: "eu", steps: [] };
   const { quotas, access } = data;
   const inCat = quotas.filter((q) => q.category === cat);
@@ -221,6 +223,7 @@ export function checkLine(line, data, classify, model) {
   const category = data.categories.find((c) => c.id === cat);
   const base = { origin, melt, cat, cats, catName: category?.name, catSource, catNote };
   if (path.kind === "exempt") return { ...base, status: "exempt", text: `${origin} is in the EEA. The steel measure does not apply.` };
+  if (path.kind === "banned") return { ...base, status: "banned", level: "high", text: `EU sanctions prohibit importing these steel products from ${origin} (Council Regulation (EU) No 833/2014 for Russia, No 765/2006 for Belarus). No quota applies.` };
   if (path.kind === "eu") return { ...base, status: "eu", text: "EU origin: no import, no quota." };
   if (path.kind === "none") return { ...base, status: "none", level: "high", text: `${origin} has no quota it can use in this category, so every tonne pays 50 %.` };
   const value = (+line.tonnes || 0) * (+line.price || 0);

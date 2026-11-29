@@ -95,3 +95,8 @@ test("two candidate categories: the riskier one is shown", () => {
   assert.equal(r.status, "checked");
   assert.match(r.text, /riskier|Same result/);
 });
+
+test("sanctioned origins are flagged, not given a quota", () => {
+  const r = checkLine({ code: "7208 38 00", origin: "Russland", clearance: "2027-01-10" }, data, classify);
+  assert.equal(r.status, "banned");
+});

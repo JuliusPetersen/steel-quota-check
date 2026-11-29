@@ -120,7 +120,7 @@ function render(lines, results) {
     const l = lines[i];
     const title = esc(l.description || l.code || `Line ${i + 1}`);
     if (r.status !== "checked") {
-      return `<article class="line"><div class="line-head"><p class="line-title">${title}</p><span class="badge none">${r.status === "out_of_scope" ? "No quota applies" : r.status === "exempt" || r.status === "eu" ? "Not affected" : r.status === "none" ? "Always 50 %" : "Needs input"}</span></div><p class="verdict">${esc(r.text)}</p></article>`;
+      return `<article class="line"><div class="line-head"><p class="line-title">${title}</p><span class="badge none">${r.status === "out_of_scope" ? "No quota applies" : r.status === "exempt" || r.status === "eu" ? "Not affected" : r.status === "none" ? "Always 50 %" : r.status === "banned" ? "Import banned" : "Needs input"}</span></div><p class="verdict">${esc(r.text)}</p></article>`;
     }
     const pays = r.importer.who === "buyer";
     if (pays && (r.level === "high" || r.level === "medium")) total += r.dutyAtRisk;
