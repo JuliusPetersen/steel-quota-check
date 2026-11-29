@@ -136,13 +136,28 @@ export function assessTiming(path, clearance, snapshot = SNAPSHOT) {
   const dayOne = steps.every((s) => ["2026-07-01", "2026-10-01"].every((k) => s.quota.quarters[k]?.days_to_exhaustion === 0));
   const when = d === 0 ? "on the opening day" : `on day ${d + 1} of the quarter`;
   if (dayOne) {
-    return { level: "high", text: `Gone on the opening day in Q3 and Q4 2026, so a line cleared ${when} would have paid 50 %. Even on the opening day, requests exceeded the volume and were only partly allocated.` };
+    return { level: "high", text: d === 0
+      ? "Gone on the opening day in Q3 and Q4 2026. Requests on that day exceeded the volume, so each got only a share in quota and the rest paid 50 %."
+      : `Gone on the opening day in Q3 and Q4 2026, so a line cleared ${when} would have paid 50 %.` };
   }
+  // Q4 ran out earlier than Q3 (or Q3 lasted): pressure is rising, so a clean history is not enough for "low".
+  const rising = steps.some((s) => {
+    const a = s.quota.quarters["2026-07-01"]?.days_to_exhaustion, b = s.quota.quarters["2026-10-01"]?.days_to_exhaustion;
+    return b !== null && b !== undefined && (a === null || a === undefined || b < a);
+  });
   if (closed === 2) return { level: "high", text: `A line cleared ${when} would have found no quota in Q3 or Q4 2026.` };
   if (closed === 1) return { level: "medium", text: `A line cleared ${when} would have found quota in one of the last two quarters, not in the other.` };
   if (unknown) return { level: "medium", text: `Quota was left ${when} in Q3 2026; Q4 2026 has not reached that day yet.` };
+  if (rising) return { level: "medium", text: `A line cleared ${when} would have found quota in both Q3 and Q4 2026, but the quota ran out earlier in Q4 than in Q3.` };
   return { level: "low", text: `A line cleared ${when} would have found quota in both Q3 and Q4 2026.` };
 }
+
+export const OPTIONS = [
+  "Declare on the opening day of the quarter. Everyone else does too, so expect only a share in quota.",
+  "Hold the goods in a customs warehouse and release them into free circulation when a quarter has room. Duty is suspended while they are stored.",
+  "Switch to an origin whose quota lasted, if the supplier has the steel melted and poured there.",
+  "Ask for DDP or a clause that puts the out-of-quota duty on the supplier.",
+];
 
 export function dayText(h, qkey, snapshot = SNAPSHOT) {
   if (!h) return "no data";
@@ -162,9 +177,12 @@ export function importer(incoterm) {
 
 export function meltAndPour(origin, melt) {
   const m = String(melt || "").trim();
-  const notes = ["Since 1 Oct 2026 the import needs verifiable proof of the melt-and-pour country, normally a mill certificate showing that country and the heat number (Implementing Regulation (EU) 2026/1963)."];
+  const notes = [
+    "Since 1 Oct 2026 the importer must provide a Mill Test Certificate with the melt-and-pour country and the heat number. Without verifiable evidence the import is rejected (Implementing Regulation (EU) 2026/1963, Art. 1 and 2).",
+    "Without a mill certificate, invoices, delivery notes or long-term supplier declarations count only if they show both items, and only until 30 Sep 2027.",
+  ];
   if (!m) notes.push("Melt-and-pour country unknown. Ask the supplier before shipping, not at the border.");
-  else if (m !== origin) notes.push(`Melted in ${m}, origin ${origin}. The quota follows non-preferential origin, so check that rolling in ${origin} really confers origin. If the steel was melted in the EU and the work abroad did not change origin, the line counts as ${origin} anyway (Art. 4(2) of 2026/1457).`);
+  else if (m !== origin) notes.push(`Melted in ${m}, origin ${origin}. The quota follows non-preferential origin, so check that rolling in ${origin} really confers origin. If the steel was melted in the EU and processed in ${origin} without a change of origin, Art. 4(2) of Implementing Regulation (EU) 2026/1457 still treats it like goods from ${origin}.`);
   return notes;
 }
 
@@ -236,6 +254,8 @@ export function checkLine(line, data, classify, model) {
       ? (per.every((p) => p.timing?.level === worst.timing.level) ? ` Same result for categories ${cats.join(" and ")}.` : ` Shown for category ${cat}, the riskier of ${cats.join(" and ")}.`)
       : ""),
     importer: importer(line.incoterm),
+    options: worst.timing.level === "high" || worst.timing.level === "medium" ? OPTIONS : [],
+    legalNote: line.clearance >= "2027-01-01" ? "The country split in Implementing Regulation (EU) 2026/1457 applies until 31 December 2026. TARIC already lists the Q1 2027 volumes, but the act for 2027 was not published by 27 November." : "",
     dutyAtRisk: value * DUTY,
     value,
     evidence: meltAndPour(origin, melt),
@@ -272,6 +292,7 @@ export function parseLines(text) {
 function num(s) {
   const t = String(s ?? "").replace(/[^\d,.-]/g, "");
   if (!t) return 0;
+  if (/^\d{1,3}(\.\d{3})+$/.test(t)) return +t.replace(/\./g, ""); // 1.200 or 12.500 = German thousands
   // 1.234,5 (German) or 1,234.5 (English)
   const de = /,\d{1,2}$/.test(t) || (t.includes(".") && t.includes(",") && t.lastIndexOf(",") > t.lastIndexOf("."));
   return +(de ? t.replace(/\./g, "").replace(",", ".") : t.replace(/,/g, ""));

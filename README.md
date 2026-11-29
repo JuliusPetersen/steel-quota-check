@@ -27,9 +27,13 @@ Tested on official EU binding tariff information (EBTI):
 | 117 German rulings (used for tuning) | rules | 49 | 27 | 41 | 0 |
 | 117 German rulings (used for tuning) | model + rules | 70 | 24 | 23 | 0 |
 | 36 holdout rulings (23 German, 13 English) | rules | 15 | 1 | 17 | 3 |
-| 36 holdout rulings | model + rules | 25 | 0 | 11 | 0 |
+| 36 holdout rulings | model + rules | 24 | 0 | 11 | 1 |
 
-The first rule version passed my own 20 test lines and got 55 of the 117 rulings wrong. A description is still wrong in about one case in three, so the page treats a CN code as the answer and a description as a guess.
+The first rule version passed my own 20 test lines and got 55 of the 117 rulings wrong. EBTI rulings describe products more fully than real order lines, so real texts will do worse.
+
+## Does Q3 predict Q4?
+
+`eval/backtest.py`: where Q3 said a quota was still open on a given day, Q4 had already run out on 9.8 % of quota-days, and only 15 of the 39 opening-day exhaustions in Q4 had also happened in Q3. The check therefore uses both quarters and never rates a quota low if it ran out earlier in Q4 than in Q3. A description is still wrong in about one case in three, so the page treats a CN code as the answer and a description as a guess.
 
 ## What is not validated
 
@@ -38,7 +42,7 @@ No buyer has used it yet. The quota history is a snapshot from 27 November 2026,
 ## Run and test
 
 ```bash
-npm test                      # 33 tests, Node 20+
+npm test                      # 36 tests, Node 20+
 python3 scripts/crawl_details.py 2026-07-01 2026-10-01 2027-01-01   # refresh TARIC pages (cached in data/raw, about 1 request per second)
 python3 scripts/build_quota_data.py && python3 scripts/build_legal_data.py
 wrangler dev                  # page and /api/extract (needs a Cloudflare account for Workers AI)

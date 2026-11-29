@@ -404,11 +404,11 @@
   "ref": "IEBTI20NT-14-9239-DEC",
   "code": "7304499390",
   "want": "out",
-  "got": "out",
+  "got": "none",
   "cands": [],
-  "ok": true,
-  "exact": true,
-  "why": "Finished or semi-finished article (fasteners, castings, forgings, parts). Not in Annex I today; the Commission must assess downstream products by 30 June 2027."
+  "ok": false,
+  "exact": false,
+  "why": "No product form found (sheet, bar, wire, tube, section)."
  },
  {
   "ref": "IEBTI19NT-14-8700",

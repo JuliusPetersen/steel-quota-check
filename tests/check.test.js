@@ -100,3 +100,20 @@ test("sanctioned origins are flagged, not given a quota", () => {
   const r = checkLine({ code: "7208 38 00", origin: "Russland", clearance: "2027-01-10" }, data, classify);
   assert.equal(r.status, "banned");
 });
+
+test("German thousands separators are read as thousands", () => {
+  const rows = parseLines("Beschreibung;KN;Ursprung;Schmelzland;Menge t;Preis €/t;Incoterm;Verzollung\nBlech;7208 51 20;Türkei;Türkei;1.200;610;CIF;10.01.2027\nBlech;7208 51 20;Türkei;Türkei;12.500;1.234,50;CIF;10.01.2027");
+  assert.equal(rows[0].tonnes, 1200);
+  assert.equal(rows[1].tonnes, 12500);
+  assert.equal(rows[1].price, 1234.5);
+});
+
+test("a quota that ran out earlier in Q4 than in Q3 is never rated low", () => {
+  const rising = data.quotas.find((q) => {
+    const a = q.quarters["2026-07-01"].days_to_exhaustion, b = q.quarters["2026-10-01"].days_to_exhaustion;
+    return q.pool === "csq" && b !== null && a !== null && b > 5 && b < a;
+  });
+  if (!rising) return;
+  const r = assessTiming({ kind: "path", steps: [{ quota: rising }] }, "2027-01-02");
+  assert.notEqual(r.level, "low");
+});

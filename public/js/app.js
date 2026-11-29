@@ -104,12 +104,14 @@ function supplierDraft(r, line) {
 
 Guten Tag,
 
-für die Einfuhr in die EU brauchen wir seit dem 1. Oktober 2026 einen prüfbaren Nachweis des Landes, in dem der Stahl erschmolzen und gegossen wurde (Verordnung (EU) 2026/1384, Durchführungsverordnung (EU) 2026/1963).
+für die Einfuhr in die EU brauchen wir seit dem 1. Oktober 2026 einen prüfbaren Nachweis des Landes, in dem der Stahl erschmolzen und gegossen wurde (Durchführungsverordnung (EU) 2026/1963).
 
-Bitte senden Sie uns vor der Verladung das Abnahmeprüfzeugnis 3.1 nach EN 10204 mit
+Bitte senden Sie uns vor der Verladung das Werkszeugnis (Mill Test Certificate) mit
 - Schmelz- und Gießland
 - Schmelznummer (Heat Number)
 - Ursprungsland der Ware
+
+Ohne diesen Nachweis lehnt der Zoll die Einfuhr ab.
 
 Danke und viele Grüße`;
 }
@@ -137,6 +139,8 @@ function render(lines, results) {
         <dt>Duty if out of quota</dt><dd class="money">${r.value ? fmtEur(r.dutyAtRisk) : "Add tonnes and value per tonne"}${r.value ? ` on a customs value of ${fmtEur(r.value)}` : ""}</dd>
         <dt>Origins that lasted</dt><dd>${alt}</dd>
       </dl>
+      ${r.legalNote ? `<p class="note">${esc(r.legalNote)}</p>` : ""}
+      ${r.options.length ? `<details><summary>Ways to lower the risk</summary><ul>${r.options.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></details>` : ""}
       <details><summary>Evidence to ask for before shipping</summary><ul>${r.evidence.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>
         <p>Draft for the supplier (German):</p><div class="draft">${esc(supplierDraft(r, l))}</div></details>
     </article>`;

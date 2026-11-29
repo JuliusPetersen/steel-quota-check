@@ -39,7 +39,7 @@
 <li>Reads order lines pasted from Excel or an ERP export, in German or English, with German number and date formats.</li>
 <li>Finds the quota category from the CN code. Without a code it reads the item text. A language model extracts facts (form, steel type, process, coating, size) and fixed rules map them to the legal categories. When the text leaves two categories open, both are checked and the riskier one is shown.</li>
 <li>Applies the access rules of 2026/1457: own country quota, shared FTA pools, "Other countries", and the countries that cannot use them.</li>
-<li>Rates the clearance date against what happened in Q3 and Q4 2026 on the same day of the quarter. A quarter still running is treated as unknown after 27 November.</li>
+<li>Rates the clearance date against what happened in Q3 and Q4 2026 on the same day of the quarter. A quarter still running is treated as unknown after 27 November. For risky lines it lists the ways out: declaring on the opening day, a customs warehouse, another origin, or DDP.</li>
 <li>Says who pays under the Incoterm. Under every term except DDP the buyer is the importer.</li>
 <li>Shows the duty if the line misses the quota, the origins whose quota lasted both quarters, and a German message asking the supplier for the mill certificate with melt-and-pour country and heat number.</li>
 </ul>
@@ -47,21 +47,29 @@
 
 <section>
 <h2>How the idea changed</h2>
-<p>My first rule-based reader passed all 20 test lines I had written myself. Then I tested it on official binding tariff information from the EU's EBTI database, where customs offices describe a product and assign its code. On 117 German rulings it got 54 right and 55 wrong. My own test lines had been too clean.</p>
+<p>My first rule-based reader passed all 20 test lines I had written myself. Then I tested it on official binding tariff information from the EU's EBTI database, where customs offices describe a product and assign its code. On 117 German rulings it named the right category 54 times and the wrong one 55 times. My own test lines had been too clean.</p>
 <p>I added the language model for the reading step and kept the legal mapping in rules, because the model mixed up legal details such as hollow sections and plates. I also learned three legal points from the errors. Ground hot-rolled sheet counts as "further worked" and falls under quarto plates. Category 20 covers galvanised welded tubes up to 168.3&nbsp;mm and not only threaded gas pipe. Hot-dip galvanised sheet splits into 4A and 4B by chemistry, which no order text states.</p>
 <p>Because I fixed the rules on those 117 cases, I then tested on 36 rulings I had not looked at (23 expired German and Austrian ones and 13 Irish ones in English):</p>
 <table>
 <thead><tr><th>Reader</th><th class="num">Exact</th><th class="num">Two candidates</th><th class="num">Wrong</th><th class="num">No answer</th></tr></thead>
 <tbody>
 <tr><td>Rules only</td><td class="num">15</td><td class="num">1</td><td class="num">17</td><td class="num">3</td></tr>
-<tr><td>Language model plus rules</td><td class="num">25</td><td class="num">0</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>Language model plus rules</td><td class="num">24</td><td class="num">0</td><td class="num">11</td><td class="num">1</td></tr>
 </tbody></table>
-<p>The model helps, but a description is still wrong in about one case in three. So the page treats the CN code as the answer and the description as a guess, says which it used, and asks for the code. The model is Llama 3.3 70B on Cloudflare Workers AI; it returns facts only, never a customs code.</p>
+<p>On the tuning set, the rules now name one exact category 49 times instead of 54, because where a text leaves two categories open they now name both (27 cases) instead of guessing one. Wrong answers fell from 55 to 41.</p>
+<p>The model helps, but a description is still wrong in about one case in three. Two limits: 36 rulings is a small test, and customs rulings describe products more fully than an order line like "Warmband 3 mm", so real order texts will do worse. So the page treats the CN code as the answer and the description as a guess, says which it used, and asks for the code. The model is Llama 3.3 70B on Cloudflare Workers AI; it returns facts only, never a customs code.</p>
+</section>
+
+<section>
+<h2>Does the last quarter predict the next one?</h2>
+<p>The rating assumes that a quota behaves next quarter roughly as it did before. I checked that with the data I have. For each of the 276 quotas and each of the first 57 days of Q4 2026, I compared "was there quota left on this day in Q3" with "was there quota left on this day in Q4".</p>
+<p>Where Q3 said yes, Q4 had already run out on 9.8&nbsp;% of those quota-days. Of the 39 quotas gone on the opening day of Q4, only 15 had been gone on the opening day of Q3. Pressure rose: 43 quotas ran out earlier in Q4 than in Q3.</p>
+<p>So the check uses both quarters, and a quota that ran out earlier in Q4 than in Q3 is never rated low. Q1 2027 has extra volume carried over from Q4 for some quotas, which works the other way. I can only test this rule once Q1 data exists.</p>
 </section>
 
 <section>
 <h2>What exists already and why this is different</h2>
-<p>M7 Metals and Shanghai Metals Market publish quota trackers with the balance of every order number. M7 adds a straight-line projection of when a quota runs out. Argus, Kallanish and Eurometal report balances. Landed-cost calculators add duties to a shipment but do not know this quota regime. Tacto's own agents compare quotes, defend price increases and track CBAM, but none covers the steel quotas.</p>
+<p>M7 Metals and Shanghai Metals Market publish quota trackers with the balance of every order number. M7 adds a straight-line projection of when a quota runs out. Argus, Kallanish and Eurometal report balances. Landed-cost calculators add duties to a shipment but do not know this quota regime. Tacto's agents compare quotes, defend price increases and track CBAM. On Tacto's public product and agent pages I found none that covers the steel quotas.</p>
 <p>The difference here: it starts from the buyer's lines, uses how each quota behaved in the last two quarters instead of a straight line (which says nothing before a quarter opens), says who pays under the Incoterm, and lists the evidence to request. Seventeen searches on 28 November 2026 found no tool that does this; that is not proof that none exists.</p>
 </section>
 
@@ -74,6 +82,8 @@
 <h2>Not validated yet</h2>
 <ul>
 <li>No buyer has used it. I do not know how many of Tacto's customers import steel themselves rather than buying from EU stockholders, where the effect shows up as a price increase instead.</li>
+<li>Much of what Tacto's customers buy is finished parts (castings, forgings, machined parts, fasteners). These are outside Annex I today, so the share of spend this check reaches may be small. The Commission must assess downstream products by 30 June 2027.</li>
+<li>For opening-day quotas, TARIC does not publish what share of the day-one requests got quota, so the check cannot say how much of a day-one line would be covered.</li>
 <li>The past two quarters are a guide, not a forecast. Q1 2027 has carried-over volume, and the country split from 2027 needs a new implementing act that I could not find by 28 November.</li>
 <li>The quota balances are a snapshot from 27 November. A live version would refresh from TARIC daily.</li>
 <li>Rules of origin are simplified. The tool takes the origin the user enters and only warns when the melt-and-pour country differs.</li>
@@ -92,13 +102,13 @@
 <ul>
 <li>Regulation (EU) 2026/1384, OJ L of 24.6.2026, Annex I and II.</li>
 <li>Commission Implementing Regulation (EU) 2026/1457, OJ L of 30.6.2026, Annex I and II.</li>
-<li>Commission Implementing Regulation (EU) 2026/1963 on melt-and-pour evidence.</li>
+<li>Commission Implementing Regulation (EU) 2026/1963 of 28 August 2026 on melt-and-pour evidence, Articles 1 to 3.</li>
 <li>European Commission, TARIC quota consultation: 283 order numbers, Q3 2026 to Q1 2027, fetched 28 November 2026 (last update 27 November).</li>
 <li>European Commission, EBTI database: 117 German rulings for tuning and 36 German and English rulings as a holdout, fetched 28 and 29 November 2026.</li>
 <li>Tacto, webinar recording "Steel Industry 2026" with the German Steel Federation, tacto.ai.</li>
 <li>M7 Metals EU Steel Quota Tracker and SMM EU Steel TRQ Quota Tracker, checked 28 November 2026.</li>
 </ul>
-<p>Scripts, tests (33) and evaluation files are in the <a href="https://github.com/JuliusPetersen/steel-quota-check">GitHub repository</a>.</p>
+<p>Scripts, tests (36) and evaluation files are in the <a href="https://github.com/JuliusPetersen/steel-quota-check">GitHub repository</a>.</p>
 </section>
 
 <section>

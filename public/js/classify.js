@@ -29,7 +29,7 @@ export function sizes(t) {
 
 export function extract(text) {
   const t = ` ${String(text || "").toLowerCase()} `;
-  const a = { type: steelType(t), coil: has(t, /nicht in rollen|not in coils|tafel|platten?\b|grobblech|quarto|zugeschnitten|cut[- ]to[- ]length/) ? false : has(t, /coil|\bband\b|bandstahl|in rollen|\brolle\b|\bstrip\b|spaltband/) };
+  const a = { _raw: String(text || ""), type: steelType(t), coil: has(t, /nicht in rollen|not in coils|tafel|platten?\b|grobblech|quarto|zugeschnitten|cut[- ]to[- ]length/) ? false : has(t, /coil|\bband\b|bandstahl|in rollen|\brolle\b|\bstrip\b|spaltband/) };
   a.plate = has(t, /grobblech|quartoblech|heavy plate|quarto|\bplate\b|blechtafel|\btafeln?\b/);
   if (has(t, /spundwand|sheet pil/)) a.form = "sheet_piling";
   else if (has(t, /eisenbahnschiene|\bschienen?\b|\brails?\b|weichenzunge|fishplate|schienenlasche/) && !has(t, /stromschiene|kupferschiene|führungsschiene|guide rail|profilschiene/)) a.form = "rail";
@@ -145,6 +145,7 @@ export function mapToCategory(a) {
 }
 
 // Facts the rules read reliably from keywords; the model is not asked for them or tends to over-set them.
+const STEEL_WORD = /stahl|steel|eisen|iron|inox|blech|rohr|tube|pipe|draht|wire|stab|\bbar|profil|section|coil|band|plate|sheet|träger|beam|1\.[0-4]\d{3}|\bs[23]\d5/i;
 const RULE_ONLY = ["plate", "rebar", "hollow", "threaded", "linePipe", "electrical", "goes", "worked"];
 const MODEL_FIELDS = ["form", "type", "process", "coating", "coil", "seamless", "thickness", "width", "diameter"];
 
@@ -152,6 +153,8 @@ export function merge(rules, model) {
   const a = { ...rules };
   for (const k of MODEL_FIELDS) if (model && model[k] !== undefined && model[k] !== null) a[k] = model[k];
   if (["semi", "rail", "sheet_piling"].includes(rules.form)) a.form = rules.form;
+  // Without any steel word in the text, do not trust a product form the model came up with.
+  if (!rules.form && !STEEL_WORD.test(rules._raw || "")) delete a.form;
   if (rules.process === "cold_formed") a.process = "cold_formed";
   for (const k of RULE_ONLY) a[k] = rules[k];
   return a;
