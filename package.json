@@ -1,0 +1,6 @@
+{
+  "name": "steel-quota-check",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/" }
+}

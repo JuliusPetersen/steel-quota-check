@@ -1,0 +1,9443 @@
+[
+{
+"order": "090006",
+"origin": "All third countries",
+"start": "16-06-2026",
+"end": "14-02-2027",
+"balance": 5941850.919,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090007",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 9980673.898,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090008",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 17221000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090009",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1999000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090013",
+"origin": "All third countries 01-01-2026 31-12-2026 0 Cubic metre [More info] 090019 All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090021",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090023",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090025",
+"origin": "All third countries",
+"start": "01-02-2026",
+"end": "30-04-2026",
+"balance": 20000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090027",
+"origin": "All third countries",
+"start": "01-02-2026",
+"end": "30-04-2026",
+"balance": 13353041.5,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090033",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090035",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2883014.431,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090039",
+"origin": "All third countries",
+"start": "15-01-2026",
+"end": "14-06-2026",
+"balance": 1262725.36,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090040",
+"origin": "All third countries",
+"start": "21-05-2026",
+"end": "15-07-2026",
+"balance": 149810.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090041",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090043",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 231000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090045",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 998380.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090046",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 342798.143,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090047",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 420539.999,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090048",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 162800.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090050",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090051",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090052",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 2024889.31,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090053",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 2041945.178,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090054",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 312171.713,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090055",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "15-05-2026",
+"balance": 4037230.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090056",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090057",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090058",
+"origin": "All third countries",
+"start": "01-08-2026",
+"end": "31-05-2027",
+"balance": 9268.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090059",
+"origin": "All third countries",
+"start": "01-11-2026",
+"end": "15-05-2027",
+"balance": 619857.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090060",
+"origin": "All third countries",
+"start": "21-07-2026",
+"end": "31-10-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090061",
+"origin": "All third countries",
+"start": "01-04-2026",
+"end": "31-07-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090062",
+"origin": "All third countries",
+"start": "01-08-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090063",
+"origin": "All third countries",
+"start": "01-06-2026",
+"end": "31-07-2026",
+"balance": 1313413.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090067",
+"origin": "All third countries",
+"start": "01-09-2026",
+"end": "31-08-2027",
+"balance": 2525000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090070",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090071",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 100841.58,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090072",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 457574742.24,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090073",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 729557.025,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090074",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 50000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090075",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 300000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090076",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 20789000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090083",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5143.78,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090084",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1192966.5,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090085",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 17760.118,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090086",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090087",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090088",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090089",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1021558.836,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090090",
+"origin": "United States",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090091",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 4504000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090092",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1821859.34,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090093",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 601708.068,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090094",
+"origin": "Multiple origins",
+"start": "15-05-2026",
+"end": "31-10-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090095",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "090096",
+"origin": "United States",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090097",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "090098",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1380800.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "090101",
+"origin": "Silk or cotton handloom products",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1868015.1,
+"unit": "EURO",
+"year": "2026"
+},
+{
+"order": "090103",
+"origin": "Silk or cotton handloom products",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2172000.0,
+"unit": "EURO",
+"year": "2026"
+},
+{
+"order": "090104",
+"origin": "Certain handicraft products (Handicrafts)",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "EURO",
+"year": "2026"
+},
+{
+"order": "090106",
+"origin": "Certain handicraft products (Handicrafts)",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2928965.851,
+"unit": "EURO",
+"year": "2026"
+},
+{
+"order": "090107",
+"origin": "ERGA OMNES",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 52883293.443,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090109",
+"origin": "ERGA OMNES",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3930429.897,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090111",
+"origin": "ERGA OMNES",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 94146742.466,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090113",
+"origin": "All third countries 01-07-2026 30-06-2027 24070 Number of items [More info] 090114 All third countries 01-07-2026 30-06-2027 710 Number of items [More info] 090115 All third countries 01-07-2026 30-06-2027 711 Number of items [More info] 090118 All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 3780000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090119",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 6764718.1,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090120",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 158391.55,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090121",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 6161000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090122",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 14522366.22,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090123",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 4763346.56,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090124",
+"origin": "China",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 211858024.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090125",
+"origin": "Thailand",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090126",
+"origin": "Indonesia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 165000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090127",
+"origin": "China",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 274037325.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090128",
+"origin": "Member countries of WTO",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 123306974.506,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090129",
+"origin": "Countries not members of the WTO",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 30000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090130",
+"origin": "Countries not members of the WTO",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1691000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090131",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3186632.807,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090132",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090135",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090138",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 302638629.94,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090139",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090140",
+"origin": "Guyana",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 10308000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090141",
+"origin": "Bangladesh",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090142",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 785007.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090143",
+"origin": "Argentina",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 697060.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090146",
+"origin": "Switzerland 01-01-2026 31-12-2026 4577 Number of items [More info] 090147 All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 62752638.14,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090148",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 5360000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090149",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 18438000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090150",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 5413000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090151",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 11741000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090152",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 19130236.48,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090154",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 59173214.17,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090155",
+"origin": "Israel",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 560000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090156",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 123045.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090157",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 167578.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090159",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "31-12-2026",
+"balance": 5645745.719,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090159",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "30-06-2026",
+"balance": 1614332.825,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090160",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "31-12-2026",
+"balance": 5645745.719,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090160",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "30-06-2026",
+"balance": 1614332.825,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090161",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 13552992.074,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090162",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 13552992.074,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090163",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 1691302.852,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090164",
+"origin": "All third countries",
+"start": "01-07-2026",
+"end": "30-06-2027",
+"balance": 1691302.852,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090165",
+"origin": "Bangladesh",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090166",
+"origin": "Bangladesh",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090167",
+"origin": "Bangladesh",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090168",
+"origin": "Bangladesh",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090169",
+"origin": "Bangladesh",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090172",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 232920523.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090173",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090174",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090175",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 26837412.08,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090176",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 545748709.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090177",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 356204594.355,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090178",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 68977302.6,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090179",
+"origin": "ERGA OMNES",
+"start": "30-05-2026",
+"end": "31-05-2027",
+"balance": 37202920.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090190",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 6500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090191",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090192",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 750000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090193",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 7000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090194",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090195",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 3500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090196",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090197",
+"origin": "Armenia",
+"start": "10-10-2026",
+"end": "31-12-2026",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090202",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2175500.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090204",
+"origin": "T\u00fcrkiye",
+"start": "01-05-2026",
+"end": "14-11-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090206",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090208",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 65912.019,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090211",
+"origin": "T\u00fcrkiye",
+"start": "16-05-2026",
+"end": "14-02-2027",
+"balance": 1247390.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090212",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2076896.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090213",
+"origin": "T\u00fcrkiye",
+"start": "01-05-2026",
+"end": "14-01-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090214",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3399832.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090215",
+"origin": "T\u00fcrkiye",
+"start": "01-03-2026",
+"end": "30-11-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090219",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 6040.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090221",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090223",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090225",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090227",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090228",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3141900.078,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090229",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090230",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090231",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090232",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090233",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090234",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090235",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090236",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090237",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090238",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090239",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090240",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090242",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090243",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1955984.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090244",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090254",
+"origin": "China 01-12-2026 28-02-2027 86301 Number of items [More info] 090255 Japan 01-12-2026 26-02-2027 76900 Number of items [More info] 090256 T\u00fcrkiye 01-12-2026 28-02-2027 56844 Number of items [More info] 090257 United Kingdom 01-12-2026 28-02-2027 47431 Number of items [More info] 090258 Korea, Republic of (South Korea) 01-12-2026 28-02-2027 30566 Number of items [More info] 090259 Mexico 01-12-2026 28-02-2027 15640 Number of items [More info] 090260 Morocco 01-12-2026 28-02-2027 10779 Number of items [More info] 090261 Serbia 01-12-2026 28-02-2027 8709 Number of items [More info] 090262 United States 01-12-2026 28-02-2027 8317 Number of items [More info] 090290 Countries subject to provisional safeguard measure with regard to imports of certain new hybrid vehicles designed for the transport of persons 01-12-2026 28-02-2027 370 Number of items [More info] 090520 China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 93749.214,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090520",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090520",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090520",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 4252100.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 45080.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 4821168.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 6277512.57,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 146860.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "01-04-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "17-01-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090535",
+"origin": "China",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 23682987.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090536",
+"origin": "Japan",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 17229500.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090537",
+"origin": "Korea, Republic of (South Korea)",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 4075611.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090538",
+"origin": "Countries subject to safeguard duties - GOES, Laminations and Cores",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 4389920.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090539",
+"origin": "T\u00fcrkiye",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 6977860.1,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090540",
+"origin": "China",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 106274.61,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090541",
+"origin": "United Arab Emirates",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 1431617.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090542",
+"origin": "Countries subject to safeguard duties - GOES, Laminations and Cores",
+"start": "25-09-2026",
+"end": "26-02-2027",
+"balance": 2410762.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090671",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 700000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090672",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 750000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090674",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1200000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090675",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090676",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 750000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090679",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3975322.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090681",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1199920.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090689",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 20000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090690",
+"origin": "Faroe Islands",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 19807.12,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090693",
+"origin": "Greenland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 48000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090701",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090703",
+"origin": "Norway",
+"start": "01-04-2026",
+"end": "31-12-2026",
+"balance": 7820487.49,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090704",
+"origin": "Thailand",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090705",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090706",
+"origin": "Thailand",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 423000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090707",
+"origin": "All third countries",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 158298.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090708",
+"origin": "Thailand",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3087991600.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090709",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2639500.274,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "090711",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 398830.3,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090715",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090716",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090717",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090718",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "30-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090719",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 575773.5,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090720",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090721",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090722",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 130074.064,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090723",
+"origin": "Norway",
+"start": "16-06-2026",
+"end": "14-02-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090724",
+"origin": "Norway",
+"start": "16-06-2026",
+"end": "14-02-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090725",
+"origin": "Norway",
+"start": "16-06-2026",
+"end": "14-02-2027",
+"balance": 27310884.8,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090726",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090727",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 59809.38,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090728",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090729",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 83174.9,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090730",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 6279022.32,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090731",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 420625.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090732",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 182027.789,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090733",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090734",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090735",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1393790.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090736",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 155896.06,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090737",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 177940.463,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090738",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 563455.359,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090739",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 124577.02,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090740",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1355530.1,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090741",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090742",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 127765.998,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090743",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4972563.752,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090744",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 298861.31,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090745",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5132321.98,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090746",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 882783.59,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090748",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090751",
+"origin": "Norway",
+"start": "01-08-2026",
+"end": "31-10-2026",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090752",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 39921817.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090756",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 21850385.8,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090757",
+"origin": "Norway",
+"start": "16-07-2026",
+"end": "15-09-2026",
+"balance": 900000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090759",
+"origin": "Norway",
+"start": "01-09-2026",
+"end": "15-10-2026",
+"balance": 600000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090761",
+"origin": "Norway",
+"start": "09-06-2026",
+"end": "31-07-2026",
+"balance": 900000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090762",
+"origin": "Norway",
+"start": "01-08-2026",
+"end": "15-09-2026",
+"balance": 899712.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090764",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2547812.467,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090765",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2286878.8,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090771",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 649.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "090772",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1433981.999,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "090774",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 370000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090776",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 95821.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090779",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090783",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 299980.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090784",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 299998.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090786",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 544848.0,
+"unit": "EURO",
+"year": "2026"
+},
+{
+"order": "090787",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 72998.839,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090792",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 950000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090793",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090794",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090795",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1652990.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090796",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090797",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1363410.45,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090798",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090799",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 499797.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090815",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090816",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090817",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2698451.94,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090822",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 550000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090823",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 150000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090824",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 472796.99,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090825",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 480560.0,
+"unit": "EURO",
+"year": "2026"
+},
+{
+"order": "090826",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 258030.147,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090827",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090828",
+"origin": "Norway",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090830",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090831",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 493944.4,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090832",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 99457.977,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090833",
+"origin": "Iceland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2624055.995,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090834",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 2723759.32,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090835",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 6681386.865,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090836",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 104328.74,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090837",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 4043779.49,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090838",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090839",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090840",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 4441548.101,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090841",
+"origin": "Iceland",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 210000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090860",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 51418604.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090861",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 8636452.12,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090862",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 131834507.001,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090863",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 1865864.98,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090864",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 52407891.006,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090865",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 14415373.92,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090866",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 2566922.61,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090867",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 4874718.939,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090868",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 1229878.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090869",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 8126736.842,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090870",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 9979271.46,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090871",
+"origin": "Norway",
+"start": "01-05-2026",
+"end": "30-04-2027",
+"balance": 6387161.85,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090872",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 334000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090874",
+"origin": "Mercosur 01-05-2026 31-12-2026 267000 Litre pure (100%) alcohol [More info] 090875 Paraguay",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 28314070.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090878",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090879",
+"origin": "Paraguay",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 6666666.667,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090880",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 1333333.333,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090881",
+"origin": "Mercosur",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 784811.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090881",
+"origin": "Mercosur",
+"start": "01-07-2026",
+"end": "30-09-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090881",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "30-06-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090882",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 666666.667,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090883",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 459765.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090884",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090885",
+"origin": "Mercosur",
+"start": "01-05-2026",
+"end": "31-12-2026",
+"balance": 1250000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090919",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1724093.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090921",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090922",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 976322.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090923",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090924",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5499997.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090925",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090926",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 4913670.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090927",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2999939.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090928",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090929",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090930",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090931",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090932",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090933",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 999957.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090934",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090935",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090936",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 999661.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090937",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2611813.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090938",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090939",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090940",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090941",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090942",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090943",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090944",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090945",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2391404.5,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090946",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090948",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090950",
+"origin": "Switzerland",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091001",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 22400000.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "091002",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091003",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 22308854.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "091004",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091005",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091006",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-03-2026",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091007",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091008",
+"origin": "Algeria",
+"start": "01-11-2026",
+"end": "31-03-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091009",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 361838.4,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091010",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 25000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091011",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091012",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091013",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091014",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091021",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091022",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091023",
+"origin": "Algeria",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1995280.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091100",
+"origin": "Multiple origins",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091101",
+"origin": "Multiple origins",
+"start": "01-05-2026",
+"end": "31-05-2026",
+"balance": 999072.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091103",
+"origin": "Multiple origins",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 600000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-12-2026",
+"end": "31-12-2026",
+"balance": 43500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-11-2026",
+"end": "30-11-2026",
+"balance": 4360734.39,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-10-2026",
+"end": "31-10-2026",
+"balance": 4470.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-05-2026",
+"end": "31-05-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-04-2026",
+"end": "30-04-2026",
+"balance": 12908.451,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-03-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-02-2026",
+"end": "28-02-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091104",
+"origin": "Multiple origins",
+"start": "01-01-2026",
+"end": "31-01-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091112",
+"origin": "Multiple origins",
+"start": "01-11-2026",
+"end": "31-05-2027",
+"balance": 27215918.4,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091118",
+"origin": "Multiple origins",
+"start": "01-04-2026",
+"end": "30-04-2026",
+"balance": 3583666.58,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091130",
+"origin": "Multiple origins",
+"start": "01-11-2026",
+"end": "28-02-2027",
+"balance": 166002770.6,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091133",
+"origin": "Multiple origins",
+"start": "01-10-2026",
+"end": "20-04-2027",
+"balance": 52527452.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091137",
+"origin": "Multiple origins",
+"start": "01-11-2026",
+"end": "31-05-2027",
+"balance": 15401660.2,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091152",
+"origin": "Jordan",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 12000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091166",
+"origin": "Jordan",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 12000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091171",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-05-2026",
+"balance": 33000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091172",
+"origin": "Lebanon",
+"start": "01-06-2026",
+"end": "31-07-2026",
+"balance": 66000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091173",
+"origin": "Lebanon",
+"start": "01-10-2026",
+"end": "31-12-2026",
+"balance": 66000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091174",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 28000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091175",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091176",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "30-12-2026",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091177",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091178",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091179",
+"origin": "Lebanon",
+"start": "01-10-2026",
+"end": "11-07-2027",
+"balance": 5572164.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091180",
+"origin": "Lebanon",
+"start": "01-10-2026",
+"end": "11-07-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091181",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091182",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091183",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091184",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 13500000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091185",
+"origin": "Lebanon",
+"start": "01-05-2026",
+"end": "31-08-2026",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091186",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 905369.03,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091187",
+"origin": "Lebanon",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 995226.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-12-2026",
+"end": "31-12-2026",
+"balance": 8400000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-11-2026",
+"end": "30-11-2026",
+"balance": 7615918.4,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-05-2026",
+"end": "31-05-2026",
+"balance": 69755.4,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-04-2026",
+"end": "30-04-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-03-2026",
+"end": "31-03-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-02-2026",
+"end": "28-02-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-01-2026",
+"end": "31-01-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091201",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 0.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091203",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5160000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091205",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5600000.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "091207",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 35722937.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091209",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 17914477.0,
+"unit": "Litre",
+"year": "2026"
+},
+{
+"order": "091211",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1120000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091213",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-03-2026",
+"balance": 18816000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091215",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 1830643.28,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091217",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 999222.5,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091218",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091219",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 10000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "091220",
+"origin": "Tunisia",
+"start": "01-01-2026",
+"end": "31-12-2026",
+"balance": 5000.0,
+"unit": "Kilogram",
+"year": "2026"
+},
+{
+"order": "090006",
+"origin": "All third countries",
+"start": "16-06-2027",
+"end": "14-02-2028",
+"balance": 33496000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090007",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 24998000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090008",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 17221000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090009",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1999000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090013",
+"origin": "All third countries 01-01-2027 31-12-2027 448500 Cubic metre [More info] 090019 All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12600000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090021",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 18550000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090023",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2804000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090025",
+"origin": "All third countries",
+"start": "01-02-2027",
+"end": "30-04-2027",
+"balance": 20000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090027",
+"origin": "All third countries",
+"start": "01-02-2027",
+"end": "30-04-2027",
+"balance": 14931000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090033",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090035",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 9770000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090039",
+"origin": "All third countries",
+"start": "15-01-2027",
+"end": "14-06-2027",
+"balance": 8156000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090040",
+"origin": "All third countries",
+"start": "21-05-2027",
+"end": "15-07-2027",
+"balance": 151000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090041",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 86223000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090043",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 231000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090045",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090046",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2965000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090047",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090048",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090050",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090051",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 52000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090052",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 2026000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090053",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 2245000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090054",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 409000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090055",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "15-05-2027",
+"balance": 4295000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090056",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1244000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090057",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090058",
+"origin": "All third countries",
+"start": "01-08-2027",
+"end": "31-05-2028",
+"balance": 74000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090059",
+"origin": "All third countries",
+"start": "01-11-2027",
+"end": "15-05-2028",
+"balance": 647000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090060",
+"origin": "All third countries",
+"start": "21-07-2027",
+"end": "31-10-2027",
+"balance": 885000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090061",
+"origin": "All third countries",
+"start": "01-04-2027",
+"end": "31-07-2027",
+"balance": 666000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090062",
+"origin": "All third countries",
+"start": "01-08-2027",
+"end": "31-12-2027",
+"balance": 810000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090063",
+"origin": "All third countries",
+"start": "01-06-2027",
+"end": "31-07-2027",
+"balance": 1387000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090067",
+"origin": "All third countries",
+"start": "01-09-2027",
+"end": "31-08-2028",
+"balance": 2525000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090070",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2700000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090071",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 888000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090072",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 458068000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090073",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090074",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 50000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090075",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090076",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20789000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090083",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 7000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090084",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1253000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090085",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 81000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090086",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 497000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090087",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 191000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090088",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 783000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090089",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1732000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090090",
+"origin": "United States",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090091",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 4504000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090092",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2820000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090093",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 6551000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090094",
+"origin": "Multiple origins",
+"start": "15-05-2027",
+"end": "31-10-2027",
+"balance": 472000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090095",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 15647.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "090096",
+"origin": "United States",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1286000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090097",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4689.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "090098",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 13808.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "090104",
+"origin": "Certain handicraft products (Handicrafts) 01-01-2027 31-12-2027 1800000 Euro (used for statistical surveillance) [More info] 090106 Certain handicraft products (Handicrafts) 01-01-2027 31-12-2027 11067000 Euro (used for statistical surveillance) [More info] 090107 ERGA OMNES",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 68000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090109",
+"origin": "ERGA OMNES",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 9000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090111",
+"origin": "ERGA OMNES",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 98000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090113",
+"origin": "All third countries 01-07-2027 30-06-2028 24070 Number of items [More info] 090114 All third countries 01-07-2027 30-06-2028 710 Number of items [More info] 090115 All third countries 01-07-2027 30-06-2028 711 Number of items [More info] 090118 All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 3780000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090119",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 7000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090120",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 164000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090121",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 6161000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090122",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 15067000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090123",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 4786000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090124",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 252641000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090125",
+"origin": "Thailand",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090126",
+"origin": "Indonesia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 165000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090127",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 275805000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090128",
+"origin": "Member countries of WTO",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 124552000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090129",
+"origin": "Countries not members of the WTO",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 30000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090130",
+"origin": "Countries not members of the WTO",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1691000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090131",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4985000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090132",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 8290000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090135",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090138",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 307105000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090139",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090140",
+"origin": "Guyana",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10308000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090141",
+"origin": "Bangladesh",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090142",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090143",
+"origin": "Argentina",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 700000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090146",
+"origin": "Switzerland 01-01-2027 31-12-2027 4600 Number of items [More info] 090147 All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 62917000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090148",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 5360000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090149",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 18438000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090150",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 5413000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090151",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 11741000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090152",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 19525000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090154",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 114669000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090155",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 560000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090156",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 236000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090157",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 260000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 149250.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 149250.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 149250.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090158",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 149250.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090159",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "31-12-2027",
+"balance": 5680000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090159",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "30-06-2027",
+"balance": 5680000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090160",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "31-12-2027",
+"balance": 5680000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090160",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "30-06-2027",
+"balance": 5680000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090161",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 15443000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090162",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 15443000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090163",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 4233000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090164",
+"origin": "All third countries",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 4233000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090165",
+"origin": "Bangladesh",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090166",
+"origin": "Bangladesh",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090167",
+"origin": "Bangladesh",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090168",
+"origin": "Bangladesh",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090169",
+"origin": "Bangladesh",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090190",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 6500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090191",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090192",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090193",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 7000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090194",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090195",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090196",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090197",
+"origin": "Armenia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090202",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090204",
+"origin": "T\u00fcrkiye",
+"start": "01-05-2027",
+"end": "14-11-2027",
+"balance": 350000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090206",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090208",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090211",
+"origin": "T\u00fcrkiye",
+"start": "16-05-2027",
+"end": "14-02-2028",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090212",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090213",
+"origin": "T\u00fcrkiye",
+"start": "01-05-2027",
+"end": "14-01-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090214",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090215",
+"origin": "T\u00fcrkiye",
+"start": "01-03-2027",
+"end": "30-11-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090219",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090221",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 8900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090223",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090225",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090227",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090228",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090229",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090230",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090231",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090232",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090233",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090234",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090235",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090236",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090237",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090238",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090239",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 120000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090240",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090242",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090243",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090244",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090250",
+"origin": "Myanmar",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 249200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090252",
+"origin": "Cambodia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 313268000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090255",
+"origin": "Japan 01-06-2027 18-06-2027 15380 Number of items [More info] 090255 Japan 01-03-2027 31-05-2027 78609 Number of items [More info] 090256 T\u00fcrkiye 01-06-2027 18-06-2027 11369 Number of items [More info] 090256 T\u00fcrkiye 01-03-2027 31-05-2027 58107 Number of items [More info] 090257 United Kingdom 01-06-2027 18-06-2027 9486 Number of items [More info] 090257 United Kingdom 01-03-2027 31-05-2027 48485 Number of items [More info] 090258 Korea, Republic of (South Korea) 01-06-2027 16-06-2027 6113 Number of items [More info] 090258 Korea, Republic of (South Korea) 01-03-2027 31-05-2027 31245 Number of items [More info] 090259 Mexico 01-06-2027 18-06-2027 3128 Number of items [More info] 090259 Mexico 01-03-2027 31-05-2027 15987 Number of items [More info] 090260 Morocco 01-06-2027 18-06-2027 2156 Number of items [More info] 090260 Morocco 01-03-2027 31-05-2027 11019 Number of items [More info] 090261 Serbia 01-06-2027 18-06-2027 1742 Number of items [More info] 090261 Serbia 01-03-2027 31-05-2027 8902 Number of items [More info] 090262 United States 01-06-2027 18-06-2027 1663 Number of items [More info] 090262 United States 01-03-2027 31-05-2027 8502 Number of items [More info] 090290 Countries subject to provisional safeguard measure with regard to imports of certain new hybrid vehicles designed for the transport of persons 01-06-2027 18-06-2027 74 Number of items [More info] 090290 Countries subject to provisional safeguard measure with regard to imports of certain new hybrid vehicles designed for the transport of persons 01-03-2027 31-05-2027 378 Number of items [More info] 090520 China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 22710.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090520",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 22710.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090520",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 22710.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090520",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 22710.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 1570090.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 1570090.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 1570090.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090521",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 1570090.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 2206670.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 2206670.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 2206670.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090522",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 2206670.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 12270.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 12270.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 12270.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090523",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 12270.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 125760.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 125760.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 125760.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090524",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 125760.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 3553190.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 3553190.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 3553190.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090525",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 3553190.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 5329790.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 5329790.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 5329790.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090526",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 5329790.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 304510.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 304510.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 304510.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090527",
+"origin": "China",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 304510.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090671",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 700000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090672",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090674",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090675",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090676",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090679",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090681",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090689",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090690",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090693",
+"origin": "Greenland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 48000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090701",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090703",
+"origin": "Norway",
+"start": "01-04-2027",
+"end": "31-12-2027",
+"balance": 13250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090704",
+"origin": "Thailand",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1816000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090705",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 742000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090706",
+"origin": "Thailand",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 423000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090707",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 631000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090708",
+"origin": "Thailand",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3096027000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090711",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090715",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090716",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 6100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090717",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 580000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090718",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 610000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090719",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 670000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090720",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 370000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090721",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090722",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090723",
+"origin": "Norway",
+"start": "16-06-2027",
+"end": "14-02-2028",
+"balance": 800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090724",
+"origin": "Norway",
+"start": "16-06-2027",
+"end": "14-02-2028",
+"balance": 260000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090725",
+"origin": "Norway",
+"start": "16-06-2027",
+"end": "14-02-2028",
+"balance": 30600000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090726",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 130000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090727",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 110000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090728",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 180000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090729",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 130000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090730",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 9000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090731",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090732",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 450000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090733",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 140000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090734",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090735",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1440000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090736",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 950000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090737",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090738",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090739",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 170000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090740",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090741",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 180000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090742",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 130000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090743",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090744",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090745",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 8000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090746",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090748",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090751",
+"origin": "Norway",
+"start": "01-08-2027",
+"end": "31-10-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090752",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 44000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090756",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 67000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090757",
+"origin": "Norway",
+"start": "16-07-2027",
+"end": "15-09-2027",
+"balance": 900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090759",
+"origin": "Norway",
+"start": "01-09-2027",
+"end": "15-10-2027",
+"balance": 600000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090761",
+"origin": "Norway",
+"start": "09-06-2027",
+"end": "31-07-2027",
+"balance": 900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090762",
+"origin": "Norway",
+"start": "01-08-2027",
+"end": "15-09-2027",
+"balance": 900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090764",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090765",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2470000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090771",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 164000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "090772",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 14340.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "090774",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 370000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090776",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 384000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090779",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1177000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090783",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090784",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090786",
+"origin": "Norway 01-01-2027 31-12-2027 544848 Euro (used for statistical surveillance) [More info] 090787 Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090792",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 950000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090793",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090794",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090795",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090796",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090797",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090798",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090799",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090815",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090816",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 350000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090817",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 13000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090822",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 550000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090823",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 150000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090824",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090825",
+"origin": "Norway 01-01-2027 31-12-2027 500000 Euro (used for statistical surveillance) [More info] 090826 Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090827",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090828",
+"origin": "Norway",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090830",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090831",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090832",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090833",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3050000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090834",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 4200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090835",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 11550000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090836",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 105000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090837",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 4095000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090838",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 5250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090839",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 840000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090840",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 5250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090841",
+"origin": "Iceland",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 210000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090860",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 52500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090861",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 10500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090862",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 136500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090863",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 2100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090864",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 58800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090865",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 14700000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090866",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 2625000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090867",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 5250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090868",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 2100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090869",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 10710000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090870",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 14385000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090871",
+"origin": "Norway",
+"start": "01-05-2027",
+"end": "30-04-2028",
+"balance": 7560000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090872",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090874",
+"origin": "Mercosur 01-01-2027 31-12-2027 800000 Litre pure (100%) alcohol [More info] 090875 Multiple origins",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090878",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090879",
+"origin": "Paraguay",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090880",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090881",
+"origin": "Mercosur",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 3750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090881",
+"origin": "Mercosur",
+"start": "01-07-2027",
+"end": "30-09-2027",
+"balance": 3750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090881",
+"origin": "Mercosur",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 3750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090881",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 3750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090882",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090883",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090884",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090885",
+"origin": "Mercosur",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090919",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090921",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090922",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090923",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090924",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090925",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090926",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090927",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090928",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090929",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090930",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090931",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090932",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090933",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090934",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090935",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090936",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090937",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090938",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090939",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090940",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090941",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090942",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090943",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090944",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090945",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090946",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090948",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "090950",
+"origin": "Switzerland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091001",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 224000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091002",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091003",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 224000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091004",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091005",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091006",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091007",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091008",
+"origin": "Algeria",
+"start": "01-11-2027",
+"end": "31-03-2028",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091009",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091010",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 25000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091011",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091012",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091013",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091014",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091021",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091022",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091023",
+"origin": "Algeria",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091100",
+"origin": "Multiple origins",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091101",
+"origin": "Multiple origins",
+"start": "01-05-2027",
+"end": "31-05-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091103",
+"origin": "Multiple origins",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 600000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091118",
+"origin": "Multiple origins",
+"start": "01-04-2027",
+"end": "30-04-2027",
+"balance": 3600000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091130",
+"origin": "Multiple origins",
+"start": "01-11-2027",
+"end": "29-02-2028",
+"balance": 175000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091133",
+"origin": "Multiple origins",
+"start": "01-10-2027",
+"end": "20-04-2028",
+"balance": 56000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091137",
+"origin": "Multiple origins",
+"start": "01-11-2027",
+"end": "31-05-2028",
+"balance": 16800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091152",
+"origin": "Jordan",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091166",
+"origin": "Jordan",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091171",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-05-2027",
+"balance": 34000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091172",
+"origin": "Lebanon",
+"start": "01-06-2027",
+"end": "31-07-2027",
+"balance": 68000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091173",
+"origin": "Lebanon",
+"start": "01-10-2027",
+"end": "31-12-2027",
+"balance": 68000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091174",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 29000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091175",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091176",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091177",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091178",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091179",
+"origin": "Lebanon",
+"start": "01-10-2027",
+"end": "11-07-2028",
+"balance": 6000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091180",
+"origin": "Lebanon",
+"start": "01-10-2027",
+"end": "11-07-2028",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091181",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091182",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091183",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091184",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 14000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091185",
+"origin": "Lebanon",
+"start": "01-05-2027",
+"end": "31-08-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091186",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091187",
+"origin": "Lebanon",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-05-2027",
+"end": "31-05-2027",
+"balance": 8400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-04-2027",
+"end": "30-04-2027",
+"balance": 8400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-03-2027",
+"end": "31-03-2027",
+"balance": 8400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-02-2027",
+"end": "28-02-2027",
+"balance": 8400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091193",
+"origin": "Multiple origins",
+"start": "01-01-2027",
+"end": "31-01-2027",
+"balance": 8400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091201",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091203",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5160000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091205",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 56000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091207",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 39337760.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091209",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 179200.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091211",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1120000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091213",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 18816000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091215",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091217",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091218",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091219",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091220",
+"origin": "Tunisia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091244",
+"origin": "Tunisia 22-01-2027 21-01-2028 140700 Number of items [More info] 091245 Tunisia 22-01-2027 21-01-2028 278234 Number of items [More info] 091246 Tunisia 22-01-2027 21-01-2028 3775450 Number of items [More info] 091247 Tunisia 22-01-2027 21-01-2028 927448 Number of items [More info] 091248 Tunisia 22-01-2027 21-01-2028 164150 Number of items [More info] 091249 Tunisia 22-01-2027 21-01-2028 281400 Number of items [More info] 091250 Tunisia 22-01-2027 21-01-2028 70936 Number of items [More info] 091251 Tunisia 22-01-2027 21-01-2028 105994 Number of items [More info] 091252 Tunisia 22-01-2027 21-01-2028 246225 Number of items [More info] 091253 Tunisia 22-01-2027 21-01-2028 175875 Number of items [More info] 091254 Tunisia 22-01-2027 21-01-2028 1776338 Number of items [More info] 091255 Tunisia 22-01-2027 21-01-2028 680050 Number of items [More info] 091256 Tunisia 22-01-2027 21-01-2028 289608 Number of items [More info] 091257 Tunisia 22-01-2027 21-01-2028 328300 Number of items [More info] 091258 Tunisia 22-01-2027 21-01-2028 351750 Number of items [More info] 091259 Tunisia 22-01-2027 21-01-2028 1166638 Number of items [More info] 091300 Israel",
+"start": "01-01-2027",
+"end": "30-06-2027",
+"balance": 33936000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091302",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091303",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 17248000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091304",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 28000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091306",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 22196000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091323",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 224000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091331",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 35000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091333",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 21280000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091341",
+"origin": "Israel",
+"start": "01-11-2027",
+"end": "15-04-2028",
+"balance": 7840000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091342",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091353",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10600000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091354",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091361",
+"origin": "Israel 01-01-2027 31-12-2027 129920 Number of items [More info] 091368 Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091369",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091370",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 40000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091371",
+"origin": "Israel",
+"start": "15-03-2027",
+"end": "30-09-2027",
+"balance": 15680000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091372",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091373",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091374",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091375",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091376",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091377",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 784000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091378",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 112000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091379",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 19656000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091380",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 6212.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091397",
+"origin": "Israel",
+"start": "01-08-2027",
+"end": "31-05-2028",
+"balance": 30000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091398",
+"origin": "Israel",
+"start": "01-11-2027",
+"end": "30-04-2028",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091399",
+"origin": "Israel",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091500",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091501",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091502",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091503",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091504",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091505",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091506",
+"origin": "Kosovo",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 15000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091508",
+"origin": "Kosovo",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091512",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091513",
+"origin": "Albania",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091514",
+"origin": "Montenegro",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 16000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091516",
+"origin": "Montenegro",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091518",
+"origin": "Montenegro",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091520",
+"origin": "Montenegro",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091522",
+"origin": "Montenegro",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091524",
+"origin": "Montenegro",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091525",
+"origin": "Montenegro",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091526",
+"origin": "Serbia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 55000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091527",
+"origin": "Serbia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12300.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091528",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 25500.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091529",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 15100.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091530",
+"origin": "Multiple origins",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 30000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091545",
+"origin": "Serbia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 15000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091546",
+"origin": "Serbia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 86000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091558",
+"origin": "North Macedonia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 169000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091559",
+"origin": "North Macedonia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 311000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091570",
+"origin": "Kosovo",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 40000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091572",
+"origin": "Kosovo",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091592",
+"origin": "Serbia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 15000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091594",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091595",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 140000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091596",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 30000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091597",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 30000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091598",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091599",
+"origin": "Bosnia and Herzegovina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 70000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091600",
+"origin": "Namibia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091602",
+"origin": "Cabo Verde",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091618",
+"origin": "Eastern and Southern Africa States",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 8000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091619",
+"origin": "Eastern and Southern Africa States",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091647",
+"origin": "Cabo Verde",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091648",
+"origin": "Cabo Verde",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091712",
+"origin": "Egypt",
+"start": "15-01-2027",
+"end": "30-06-2027",
+"balance": 6611390.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091783",
+"origin": "Egypt",
+"start": "15-11-2027",
+"end": "15-05-2028",
+"balance": 4958543.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091784",
+"origin": "Egypt",
+"start": "01-12-2027",
+"end": "31-05-2028",
+"balance": 36300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091785",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091786",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1611000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091787",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 638000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091788",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 638000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091789",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 638000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091790",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1611000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091791",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1611000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091792",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 638000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091793",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 638000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091794",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1611000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091795",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1611000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091796",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 23185000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091797",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 81149000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091798",
+"origin": "Egypt",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 92742000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091799",
+"origin": "Egypt",
+"start": "01-10-2027",
+"end": "30-04-2028",
+"balance": 11687000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091801",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091802",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091804",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 460000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091806",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091808",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091818",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091820",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091822",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 57156000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091824",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3620000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091826",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1267000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091829",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4718500.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091830",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 350000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091831",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091832",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091833",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 30000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091834",
+"origin": "Mexico",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2010000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091835",
+"origin": "Mexico",
+"start": "01-06-2027",
+"end": "31-10-2027",
+"balance": 350000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091837",
+"origin": "Mexico",
+"start": "01-06-2027",
+"end": "31-10-2027",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091839",
+"origin": "Mexico",
+"start": "01-11-2027",
+"end": "31-05-2028",
+"balance": 350000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091841",
+"origin": "Mexico",
+"start": "01-11-2027",
+"end": "31-05-2028",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091843",
+"origin": "Mexico",
+"start": "01-03-2027",
+"end": "30-11-2027",
+"balance": 600000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091845",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091849",
+"origin": "Mexico",
+"start": "01-10-2027",
+"end": "31-05-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091851",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091853",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 15500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091854",
+"origin": "Mexico",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 6000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091855",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 275000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091857",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091859",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091861",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091863",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091865",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 30000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091867",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091869",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091875",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091877",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091879",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091881",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091883",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091885",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091887",
+"origin": "Mexico",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091892",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 85154300.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091893",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 36494700.0,
+"unit": "Litre",
+"year": "2027"
+},
+{
+"order": "091894",
+"origin": "South Africa",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 80000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091921",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 11900000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091922",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12927000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091923",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 24650000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091924",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091925",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1166000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091926",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091927",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091928",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091931",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091932",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091933",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091934",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091935",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 40000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091936",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091944",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091945",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 21200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091946",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 32200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091947",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091948",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 11000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091949",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091952",
+"origin": "Chile 01-01-2027 31-12-2027 50000 Litre pure (100%) alcohol [More info] 091953 Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 800000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091954",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091955",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091956",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091957",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1100000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091958",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "091959",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 10000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092011",
+"origin": "Argentina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 19090000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092012",
+"origin": "Australia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5851000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092013",
+"origin": "New Zealand",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 125769000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092014",
+"origin": "Uruguay",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4759000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092015",
+"origin": "Member countries of WTO",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092019",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 92000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092101",
+"origin": "Argentina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 19090000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092102",
+"origin": "Argentina",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 19090000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092105",
+"origin": "Australia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5851000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092106",
+"origin": "Australia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 5851000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092109",
+"origin": "New Zealand",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 125769000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092110",
+"origin": "New Zealand",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 125769000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092111",
+"origin": "Uruguay",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4759000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092112",
+"origin": "Uruguay",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4759000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092115",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12927000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092116",
+"origin": "Chile",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12927000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092118",
+"origin": "Iceland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 300000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092125",
+"origin": "Greenland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 48000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092126",
+"origin": "Greenland",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 48000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092129",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092130",
+"origin": "Faroe Islands",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092131",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092132",
+"origin": "T\u00fcrkiye",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092171",
+"origin": "Member countries of WTO",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092175",
+"origin": "Member countries of WTO",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092181",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 92000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092202",
+"origin": "Multiple origins",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092202",
+"origin": "Multiple origins",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092203",
+"origin": "United States",
+"start": "01-04-2027",
+"end": "30-06-2027",
+"balance": 8750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092203",
+"origin": "United States",
+"start": "01-01-2027",
+"end": "31-03-2027",
+"balance": 8750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092450",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 3500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092451",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 270000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092452",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092453",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 86000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092454",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 2310000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092455",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 377000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092456",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 92000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092457",
+"origin": "Korea, Republic of (South Korea) 01-07-2027 30-06-2028 17805290 Square metre [More info] 092458 Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 286000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092459",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 3437000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092460",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 1718000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092461",
+"origin": "Korea, Republic of (South Korea)",
+"start": "01-07-2027",
+"end": "30-06-2028",
+"balance": 203000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092501",
+"origin": "ERGA OMNES 01-09-2027 31-08-2028 1870000 Euro (used for statistical surveillance) [More info] 092551 ERGA OMNES",
+"start": "01-01-2027",
+"end": "30-06-2027",
+"balance": 150000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092903",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092905",
+"origin": "All third countries",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 20000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "092928",
+"origin": "ERGA OMNES",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 1700000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096002",
+"origin": "United Kingdom",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096004",
+"origin": "United Kingdom",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096006",
+"origin": "United Kingdom",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 57500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096700",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096701",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 35000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096702",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 750000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096703",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 7700000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096704",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 100000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096705",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 30000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096707",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 33200000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096708",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 17500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096709",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 24400000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096711",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 85000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096714",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 25000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096715",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 30000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096717",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 375000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096718",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2250000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096719",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 7500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096720",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 3000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096723",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 125000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096724",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 2500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096725",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 150000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096726",
+"origin": "Ukraine",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 8000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096802",
+"origin": "Moldova, Republic of",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 40000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096803",
+"origin": "Moldova, Republic of",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 50000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096804",
+"origin": "Moldova, Republic of",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 61000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096806",
+"origin": "Moldova, Republic of",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 4500000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "096820",
+"origin": "Georgia",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 220000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "097014",
+"origin": "Central America",
+"start": "01-08-2027",
+"end": "31-07-2028",
+"balance": 4000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "097015",
+"origin": "Central America",
+"start": "01-08-2027",
+"end": "31-07-2028",
+"balance": 5000000.0,
+"unit": "Kilogram",
+"year": "2027"
+},
+{
+"order": "097016",
+"origin": "Central America",
+"start": "01-01-2027",
+"end": "31-12-2027",
+"balance": 12000000.0,
+"unit": "Kilogram",
+"year": "2027"
+}
+]
